@@ -1,5 +1,5 @@
 # Seokhong Min's NetFPGA Repository !!!
-![Alt Text](https://github.com/{user}/{repo}/image/image.gif)
+![Alt Text](https://github.com/{user}/{repo}/image/shmin.jpg)
 
 
 ## Welcome
