@@ -3,7 +3,7 @@
 ***
 
 * **NetFPGA Old (TBD)**
- * NetFPGA Papers
+ * NetFPGA Papers (International Conference)
     * Seok Hong Min, Jae Young Lee, Byung Chul Kim, 'A Network Emulator on the NetFPGA Platform', 1st Asia NetFPGA Developers Workshop, Daejeon, Korea, June 14, 2010.
     * Seok Hong Min, Yoon Cheol Choi, Namgon Kim, Wan Kim, Oh Chan Kwon, Byung Chul Kim, Jae Yong Lee, Dae Yong Kim, Jongwon Kim, Hwangjun Song, 'Implementation of a Programmable Service Composition Network using NetFPGA-based OpenFlow Switches,' 1st Asia NetFPGA Developers Workshop, Daejeon, Korea, June 14, 2010.
     * Seok Hong Min; Byung Chul Kim; Jae Yong Lee; , 'NetFPGA-based scheduler implementation for resource virtualization of Future Internet testbed,' ICT Convergence (ICTC), 2011 International Conference on , vol., no., pp.597-602, 28-30 Sept. 2011.
