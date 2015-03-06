@@ -34,3 +34,9 @@ PC programming can be done either via a USB cable connected to the USB PROG port
        * iMPACT first programs the FPGA directly with a special purpose BPI flash interface. 
        * It will then transfer the .mcs bitstream to the flash through that interface. 
      * This process is fully automated by the iMPACT program, so a designer only needs to be concerned with the creation of the .mcs file using Xilinx’s design software.
+
+**2. Power Supplies**
+  * The NetFPGA-1G-CML requires a 12V, 5A, or greater power source.
+  * Power is supplied via the J17 Molex connector at the rear of the PCB, as is often done with high performance PC graphics cards. 
+  * No power is supplied via the PCIe motherboard bus connector. 
+  * If a PCIe Molex connector is not available, an adapter (Logisys AD201 or equivalent) can be used to convert the more common 12V 6-pin connections to the required PCIe Molex
