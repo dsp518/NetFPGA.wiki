@@ -12,7 +12,9 @@
     * Network Virtualization and QoS control Scheme for NetFPGA-based  OpenFlow Networks, ICEIC
 
 
-* **NetFPGA CML**
+**NetFPGA CML**
+([NetFPGA 1G CML Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration))
+
 
 **1. FPGA Configuration**
   * The FPGA may be configured from three different sources. 
@@ -40,3 +42,9 @@ PC programming can be done either via a USB cable connected to the USB PROG port
   * Power is supplied via the J17 Molex connector at the rear of the PCB, as is often done with high performance PC graphics cards. 
   * No power is supplied via the PCIe motherboard bus connector. 
   * If a PCIe Molex connector is not available, an adapter (Logisys AD201 or equivalent) can be used to convert the more common 12V 6-pin connections to the required PCIe Molex
+  * Analog Devices voltage regulators provide a number of on-board power and reference voltages that are derived from the main 12V supply
+  * The on-board battery that supports encryption key storage and the real-time clock is charged when the PCB is powered on and should not need to be replaced during the lifetime of the board.
+  * VADJ controls the signal levels used between the FMC connector and two FPGA Select I/O banks and can be set to 1.2 V, 1.8 V, 2.5 V, or 3.3 V as needed.
+     * The board is shipped with the VADJ supply turned off.
+     * To turn on VADJ, jumper JP5 is installed and the FPGA is configured to drive the VADJ_EN pin (AD16) high.
+     * The VADJ voltage is selected via the FPGA configuration using pins AF19 and AF20 as shown in Table 2.
