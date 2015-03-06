@@ -19,3 +19,8 @@
      * an on-board BPI flash
      * an off-board USB flash drive
      * via a PC. 
+  * The NetFPGA-1G-CML follows a specific configuration sequence when it powers up and comes out of reset.
+     * If a valid “download.bit” file is detected on an attached USB flash drive, that bitstream will be used to program the FPGA. 
+     * The flash drive must be FAT formatted, contain a single “download.bit” file, and be attached to the USB-HOST port (J13) with jumper JP4 in place. 
+     * If no flash drive bitstream is detected, an attempt will be made to configure the device from the on-board BPI flash address 0x0. 
+     * If no flash bitstream is available, the board idles until it is programmed from a PC.
