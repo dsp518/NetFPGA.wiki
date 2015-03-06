@@ -15,4 +15,7 @@
 * **NetFPGA CML**
 
 **1. FPGA Configuration**
-  * The FPGA may be configured from three different sources. These include the on-board BPI flash, an off-board USB flash drive, or via a PC. 
+  * The FPGA may be configured from three different sources. 
+     * an on-board BPI flash
+     * an off-board USB flash drive
+     * via a PC. 
