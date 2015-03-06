@@ -11,6 +11,8 @@
     * NetFPGA-based OpenFlow Switch Extension for OpenFlow Testbed, ICEIC.
     * Network Virtualization and QoS control Scheme for NetFPGA-based  OpenFlow Networks, ICEIC
 
+
 * **NetFPGA CML**
+
 **1. FPGA Configuration**
-`AAA`
+  * The FPGA may be configured from three different sources. These include the on-board BPI flash, an off-board USB flash drive, or via a PC. 
