@@ -48,3 +48,4 @@ PC programming can be done either via a USB cable connected to the USB PROG port
      * The board is shipped with the VADJ supply turned off.
      * To turn on VADJ, jumper JP5 is installed and the FPGA is configured to drive the VADJ_EN pin (AD16) high.
      * The VADJ voltage is selected via the FPGA configuration using pins AF19 and AF20 as shown in Table 2.
+  * When jumper JP4 is in place, the USB HID connector provides 5V at up to 0.5 A to external USB devices, including keyboards, mice, and thumb drives. An Analog Devices ADM1177 hot swap controller and power monitor is used to limit output current and allow safe device attachment and removal while the board is powered up. The PIC can also measure USB current and voltage by accessing the on-chip power monitor via the PIC I2C peripheral bus.
