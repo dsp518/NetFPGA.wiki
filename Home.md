@@ -24,3 +24,6 @@
      * The flash drive must be FAT formatted, contain a single “download.bit” file, and be attached to the USB-HOST port (J13) with jumper JP4 in place. 
      * If no flash drive bitstream is detected, an attempt will be made to configure the device from the on-board BPI flash address 0x0. 
      * If no flash bitstream is available, the board idles until it is programmed from a PC.
+PC programming can be done either via a USB cable connected to the USB PROG port (J12), or a JTAG programming cable connected to the XILINX PROG CABLE port (J15). 
+     * Any flash drive bitstreams that are not built for the Xilinx XC7K325T FPGA will be ignored. 
+     * This power-on programming sequence can be re-initiated at any time after power is applied by depressing the red PROG button (BTN5).
