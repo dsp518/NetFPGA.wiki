@@ -29,6 +29,15 @@
 
 ## NetFPGA Setup
 * Step 1: NetFPGA-1G-CML GitHub 저장소 복제(clone)
+   * NetFPGA-10G-live 저장소의 [CML fork(CML 버전)](https://github.com/NetFPGA/NetFPGA-1G-CML-live) 복제
+      * 만약 페이지가 열리지 않는다면, GitHub에서 로그인 후 다시 방문
+      * 페이지의 오른쪽에서 복제 URL의 HTTPS를 복사
+      * 아래의 명령어를 이용하여 작업 디렉토리로 저장소 복제
+         * $ git clone https://github.com/NetFPGA/NetFPGA-1G-CML-live.git
+      * 위의 작업동안 GitHUB의 로그인 부분이 나타남
+      * 브랜치와 풀 업데이트 간의 검색이 용이하기 때문에 한 브랜치의 ZIP 파일을 다운로드 하는 것 보다는 저장소 복제를 권장
+
+
 * Step 2: NetFPGA-1G-CML을 이용을 위한 환경 설정
 * Step 3: 하드웨어와 시뮬레이션을 위한 라이브러리들과 IP core 빌드
 * Step 4: 프로젝트 빌드 및 비트 파일 다운로드
