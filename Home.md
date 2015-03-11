@@ -15,6 +15,26 @@
 **NetFPGA CML**
 ([NetFPGA 1G CML Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration))
 
+**System Requirements**
+  *OS: Fedora 20 64-bit (kernel version 3.14.7 at the time of writing)
+  *Xilinx Tools - ISE Design Suite 14.6
+
+  *Operating System Setup
+     *Fedora의 패키지 관리자인 yum을 이용하여 필요 패키지 설치 
+        *$ sudo yum groups mark convert
+        *$ sudo yum group install "Fedora Eclipse"
+        *$ sudo yum install make git minicom
+     *필요자료의 저장소를 검색하기 위한 qgit 과 wireshark 설치
+        *sudo yum install qgit wireshark wireshark-gnome
+  *NetFPGA Setup
+     *Step 1: NetFPGA-1G-CML GitHub 저장소 복제(clone)
+     *Step 2: NetFPGA-1G-CML을 이용을 위한 환경 설정
+     *Step 3: 하드웨어와 시뮬레이션을 위한 라이브러리들과 IP core 빌드
+     *Step 4: 프로젝트 빌드 및 비트 파일 다운로드
+     *Step 5: 시스템 장치로써의 NetFPGA-1G-CML 설치
+     *Step 6: 테스트 인프라를 가지고 있는 하드웨어의 디자인 검증
+
+
 
 **1. FPGA Configuration**
   * The FPGA may be configured from three different sources. 
