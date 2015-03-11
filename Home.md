@@ -15,6 +15,10 @@
 # NetFPGA CML
 ([NetFPGA 1G CML Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration))
 
+## Registration
+* GitHub 저장소에 액세스 하기 위하여 등록 페이지를 방문하여 등록해야 함 (이때, GitHub 계정이 있어야 함)
+   * [Registration page](http://netfpga.org/2014/#/CML_reg_form/)
+
 ## System Requirements
 * OS: Fedora 20 64-bit (kernel version 3.14.7 at the time of writing)
 * Xilinx Tools - ISE Design Suite 14.6
@@ -30,11 +34,9 @@
 ## NetFPGA Setup
 * Step 1: NetFPGA-1G-CML GitHub 저장소 복제(clone)
    * NetFPGA-10G-live 저장소의 [CML fork(CML 버전)](https://github.com/NetFPGA/NetFPGA-1G-CML-live) 복제
-      * 만약 페이지가 열리지 않는다면, GitHub에서 로그인 후 다시 방문
-      * 페이지의 오른쪽에서 복제 URL의 HTTPS를 복사 (?)
       * 아래의 명령어를 이용하여 작업 디렉토리로 저장소 복제
          * $ git clone https://github.com/NetFPGA/NetFPGA-1G-CML-live.git
-      * 위의 작업동안 GitHUB의 로그인 부분이 나타남
+      * 위의 작업동안 GitHub의 로그인 부분이 나타남 (계정과 패스워드 입력 후 진행)
       * 브랜치와 풀 업데이트 간의 검색이 용이하기 때문에 한 브랜치의 ZIP 파일을 다운로드 하는 것 보다는 저장소 복제를 권장
 
 
