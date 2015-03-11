@@ -51,7 +51,7 @@
       * 환경 변수와 설정을 업데이트하고 적용
           * $ source bashrc_addon_NetFPGA_10G
       * 저장소의 루트 디렉토리로의 경로가 설정대로 표시되는지를 확인하여 설정 검증
-          * $ echo $NF_ROOT
+          * $ echo $NF_ROOT  ->  /root/NetFPGA-10G-live (expected output)
 
 * Step 3: 하드웨어와 시뮬레이션을 위한 라이브러리들과 IP core 빌드
 * Step 4: 프로젝트 빌드 및 비트 파일 다운로드
