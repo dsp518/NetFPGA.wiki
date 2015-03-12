@@ -25,7 +25,7 @@
       * 아래의 명령어를 이용하여 작업 디렉토리로 저장소 복제
          * $ git clone https://github.com/NetFPGA/NetFPGA-1G-CML-live.git
 
-             [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/CML%20fork.jpg | height = 200px ]]
+             [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/CML%20fork.jpg | height = 180px ]]
 
 
       * 위의 작업동안 GitHub의 로그인 부분이 나타남 (계정과 패스워드 입력 후 진행)
@@ -55,7 +55,7 @@
       * make cml_cores
    * 다소 시간이 걸리며, '//Xilinx PCIe core installed.' 메시지를 출력 함
 
-           [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 800px ]]
+           [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 600px ]]
 
    * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
 
