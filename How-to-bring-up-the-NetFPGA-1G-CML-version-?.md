@@ -1,4 +1,4 @@
-# [NetFPGA 1G CML Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration)
+## [NetFPGA 1G CML Getting Started Guide](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Getting-Started-Guide)
 
 ## Registration
 * GitHub 저장소에 액세스 하기 위하여 등록 페이지를 방문하여 등록해야 함 (이때, GitHub 계정이 있어야 함)
@@ -45,6 +45,13 @@
           * $ echo $NF_ROOT  ->  /root/NetFPGA-10G-live (expected output)
 
 * Step 3: 하드웨어와 시뮬레이션을 위한 라이브러리들과 IP core 빌드
+   * 1. 하드웨어와 시뮬레이션 테스트를 위한 하드웨어 테스트 라이브러리들은 다음과 같이 빌드 함
+      * $ cd $NF_ROOT
+      * $ make hwtestlib
+   * NF-1 CML 프로젝트에서 사용되는 IP 코어들은 다음과 같이 빌드 함
+      * make cml_cores
+   * 다소 시간이 걸리며, '//Xilinx PCIe core installed.' 메시지를 출력 함
+   * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
 * Step 4: 프로젝트 빌드 및 비트 파일 다운로드
 * Step 5: 시스템 장치로써의 NetFPGA-1G-CML 설치
 * Step 6: 테스트 인프라를 가지고 있는 하드웨어의 디자인 검증
