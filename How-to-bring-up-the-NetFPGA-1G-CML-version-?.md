@@ -48,10 +48,27 @@
    * 1. 하드웨어와 시뮬레이션 테스트를 위한 하드웨어 테스트 라이브러리들은 다음과 같이 빌드 함
       * $ cd $NF_ROOT
       * $ make hwtestlib
-   * NF-1 CML 프로젝트에서 사용되는 IP 코어들은 다음과 같이 빌드 함
+   * 2. NF-1 CML 프로젝트에서 사용되는 IP 코어들은 다음과 같이 빌드 함
       * make cml_cores
    * 다소 시간이 걸리며, '//Xilinx PCIe core installed.' 메시지를 출력 함
    * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
+
 * Step 4: 프로젝트 빌드 및 비트 파일 다운로드
+   * 1. 프로젝트 빌드는 해당 프로젝트의, 예를 들면 reference_nic_nf1_cml, 디렉토리로 이동하여 다음과 같이 빌드 함
+      * $ cd $NF_DESIGN_DIR
+      * $ make
+      * 이 과정은 자일링스 디자인 툴인 ISE 14.6에서 synthesis, implementation, place and route, and bitfile generation을 수행 함
+      * 다소 시간이 걸리며, 올바르게 수행되면 'make'의 마지막 2줄인 다음과 같은 메시지를 출력하며 종료 함
+         * mkdir -p bitfiles
+         * cp hw/implementation/download.bit bitfiles/reference_nic_nf1_cml.bit
+   * 2. 위의 과정이 종료되면 또 다른 'make' 명령어를 이용하여 보드로 비트스트림 파일(reference_nic_nf1_cml/bitfiles에 위치)을 다운로드 할 수 있게 됨
+      * $ make download
+   * 3. 위의 과정은 J12인 USB_PROG 포트를 통하여 보내는 비트스트림 데이터에 의하여 FPGA의 회로를 구성 함
+      * 정상적으로 수행이 되면'make download'의 마지막 4줄이 다음과 같이 출력 됨
+          * INFO:iMPACT - '1': Checking done pin....done.
+          * '1: Programmed successfully.
+          * Elapsed time =     62 sec.
+          * rm -f bitfiles/download.bit
+
 * Step 5: 시스템 장치로써의 NetFPGA-1G-CML 설치
 * Step 6: 테스트 인프라를 가지고 있는 하드웨어의 디자인 검증
