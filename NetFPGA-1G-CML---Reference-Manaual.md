@@ -1,1 +1,1 @@
-NetFPGA 1G CML - Reference Manaual
+[NetFPGA 1G CML - Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration)
