@@ -39,11 +39,13 @@
       * 저장소 루트 디렉토리의 'bashrc_addon_NetFPGA_10G' 파일을 이용하여 다음과 같이 설정
           * NF_ROOT는 저장소의 기본(base) 디렉토리를 지시해야 함
           * NF_DESIGN_DIR 는 프로젝트가 실행되기를 원하는 디렉토리를 지시해야 함
-          * 예제) reference_nic_nf1_cml -> NF_DESIGN_DIR=${NF_ROOT}/projects/reference_nic_nf1_cml
+          * 예제) reference_nic_nf1_cml 
+                  ->  NF_DESIGN_DIR=${NF_ROOT}/projects/reference_nic_nf1_cml
       * 환경 변수와 설정을 업데이트하고 적용
           * $ source bashrc_addon_NetFPGA_10G
       * 저장소의 루트 디렉토리로의 경로가 설정대로 표시되는지를 확인하여 설정 검증
-          * $ echo $NF_ROOT  ->  /root/NetFPGA-10G-live (expected output)
+          * $ echo $NF_ROOT
+            ->  /root/NetFPGA-10G-live (expected output)
 
 * Step 3: 하드웨어와 시뮬레이션을 위한 라이브러리들과 IP core 빌드
    * 1. 하드웨어와 시뮬레이션 테스트를 위한 하드웨어 테스트 라이브러리들은 다음과 같이 빌드 함
@@ -59,13 +61,13 @@
       * $ cd $NF_DESIGN_DIR
       * $ make
       * 이 과정은 자일링스 디자인 툴인 ISE 14.6에서 synthesis, implementation, place and route, and bitfile generation을 수행 함
-      * 다소 시간이 걸리며, 올바르게 수행되면 'make'의 마지막 2줄인 다음과 같은 메시지를 출력하며 종료 함
+      * 다소 시간이 걸리며, 올바르게 수행되면 'make' 의 마지막 2줄인 다음과 같은 메시지를 출력하며 종료 함
          * mkdir -p bitfiles
          * cp hw/implementation/download.bit bitfiles/reference_nic_nf1_cml.bit
    * 2. 위의 과정이 종료되면 또 다른 'make' 명령어를 이용하여 보드로 비트스트림 파일(reference_nic_nf1_cml/bitfiles에 위치)을 다운로드 할 수 있게 됨
       * $ make download
    * 3. 위의 과정은 J12인 USB_PROG 포트를 통하여 보내는 비트스트림 데이터에 의하여 FPGA의 회로를 구성 함
-      * 정상적으로 수행이 되면'make download'의 마지막 4줄이 다음과 같이 출력 됨
+      * 정상적으로 수행이 되면 'make download' 의 마지막 4줄이 다음과 같이 출력 됨
           * INFO:iMPACT - '1': Checking done pin....done.
           * '1: Programmed successfully.
           * Elapsed time =     62 sec.
