@@ -1,0 +1,45 @@
+# NetFPGA CML
+([NetFPGA 1G CML Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration))
+
+## Registration
+* GitHub 저장소에 액세스 하기 위하여 등록 페이지를 방문하여 등록해야 함 (이때, GitHub 계정이 있어야 함)
+   * [Registration page](http://netfpga.org/2014/#/CML_reg_form/)
+
+## System Requirements
+* OS: Fedora 20 64-bit (kernel version 3.14.7 at the time of writing)
+* Xilinx Tools - ISE Design Suite 14.6
+
+## Operating System Setup
+* Fedora의 패키지 관리자인 yum을 이용하여 필요 패키지 설치 
+   * $ sudo yum groups mark convert
+   * $ sudo yum group install "Fedora Eclipse"
+   * $ sudo yum install make git minicom
+* 필요자료의 저장소를 검색하기 위한 qgit 과 wireshark 설치
+   * $ sudo yum install qgit wireshark wireshark-gnome
+
+## NetFPGA Setup
+* Step 1: NetFPGA-1G-CML GitHub 저장소 복제(clone) - 다소 시간이 걸림
+   * NetFPGA-10G-live 저장소의 [CML fork(CML 버전)](https://github.com/NetFPGA/NetFPGA-1G-CML-live) 복제
+      * 아래의 명령어를 이용하여 작업 디렉토리로 저장소 복제
+         * $ git clone https://github.com/NetFPGA/NetFPGA-1G-CML-live.git
+      * 위의 작업동안 GitHub의 로그인 부분이 나타남 (계정과 패스워드 입력 후 진행)
+      * 브랜치와 풀 업데이트 간의 검색이 용이하기 때문에 한 브랜치의 ZIP 파일을 다운로드 하는 것 보다는 저장소 복제를 권장
+
+* Step 2: NetFPGA-1G-CML을 이용을 위한 환경 설정
+   * 1. 자일링스 툴 설치 디렉토리에 있는 'settings64.sh' 스크립트를 실행하여 환경 PATH에 자일링스 툴 등록
+      * By default, the command is:
+          * $ source /opt/Xilinx/14.6/ISE_DS/settings64.sh
+   * 2. NetFPGA-10G-live 빌드 시스템이 필요로 하는 경로 설정
+      * 저장소 루트 디렉토리의 'bashrc_addon_NetFPGA_10G' 파일을 이용하여 다음과 같이 설정
+          * NF_ROOT는 저장소의 기본(base) 디렉토리를 지시해야 함
+          * NF_DESIGN_DIR 는 프로젝트가 실행되기를 원하는 디렉토리를 지시해야 함
+          * 예제) reference_nic_nf1_cml -> NF_DESIGN_DIR=${NF_ROOT}/projects/reference_nic_nf1_cml
+      * 환경 변수와 설정을 업데이트하고 적용
+          * $ source bashrc_addon_NetFPGA_10G
+      * 저장소의 루트 디렉토리로의 경로가 설정대로 표시되는지를 확인하여 설정 검증
+          * $ echo $NF_ROOT  ->  /root/NetFPGA-10G-live (expected output)
+
+* Step 3: 하드웨어와 시뮬레이션을 위한 라이브러리들과 IP core 빌드
+* Step 4: 프로젝트 빌드 및 비트 파일 다운로드
+* Step 5: 시스템 장치로써의 NetFPGA-1G-CML 설치
+* Step 6: 테스트 인프라를 가지고 있는 하드웨어의 디자인 검증
