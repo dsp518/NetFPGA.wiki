@@ -1,4 +1,4 @@
-# How to bring-up the NetFPGA 1G CML([NetFPGA 1G CML Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration))
+# [NetFPGA 1G CML Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration))
 
 ## Registration
 * GitHub 저장소에 액세스 하기 위하여 등록 페이지를 방문하여 등록해야 함 (이때, GitHub 계정이 있어야 함)
