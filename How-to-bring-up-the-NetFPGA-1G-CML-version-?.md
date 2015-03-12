@@ -54,7 +54,9 @@
    * 2. NF-1 CML 프로젝트에서 사용되는 IP 코어들은 다음과 같이 빌드 함
       * make cml_cores
    * 다소 시간이 걸리며, '//Xilinx PCIe core installed.' 메시지를 출력 함
-        ![](https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg)
+
+         [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 2000px ]]
+
    * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
 
 * Step 4: 프로젝트 빌드 및 비트 파일 다운로드
