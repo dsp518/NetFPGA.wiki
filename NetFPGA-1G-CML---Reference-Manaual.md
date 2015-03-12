@@ -1,1 +1,35 @@
 [NetFPGA 1G CML - Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration)
+
+**1. FPGA Configuration**
+  * The FPGA may be configured from three different sources. 
+     * an on-board BPI flash
+     * an off-board USB flash drive
+     * via a PC. 
+  * The NetFPGA-1G-CML follows a specific configuration sequence when it powers up and comes out of reset.
+     * If a valid “download.bit” file is detected on an attached USB flash drive, that bitstream will be used to program the FPGA. 
+     * The flash drive must be FAT formatted, contain a single “download.bit” file, and be attached to the USB-HOST port (J13) with jumper JP4 in place. 
+     * If no flash drive bitstream is detected, an attempt will be made to configure the device from the on-board BPI flash address 0x0. 
+     * If no flash bitstream is available, the board idles until it is programmed from a PC.
+PC programming can be done either via a USB cable connected to the USB PROG port (J12), or a JTAG programming cable connected to the XILINX PROG CABLE port (J15). 
+     * Any flash drive bitstreams that are not built for the Xilinx XC7K325T FPGA will be ignored. 
+     * This power-on programming sequence can be re-initiated at any time after power is applied by depressing the red PROG button (BTN5).
+  * Both Digilent and Xilinx distribute free software that can be used to transfer bitstreams from a PC as well as create bitstream files to load via a flash drive.
+     * Digilent’s Adept and Xilinx’s iMPACT applications can directly program the FPGA using a .bit file via a standard USB A to Micro B cable connected to J12 or through any of several Digilent JTAG programming cables connected to J15.
+  * The on-board BPI flash is programmed via similar means. 
+     * When programming the BPI, iMPACT transfers a .mcs format bitstream to the flash in a two-step process. 
+       * iMPACT first programs the FPGA directly with a special purpose BPI flash interface. 
+       * It will then transfer the .mcs bitstream to the flash through that interface. 
+     * This process is fully automated by the iMPACT program, so a designer only needs to be concerned with the creation of the .mcs file using Xilinx’s design software.
+
+**2. Power Supplies**
+  * The NetFPGA-1G-CML requires a 12V, 5A, or greater power source.
+  * Power is supplied via the J17 Molex connector at the rear of the PCB, as is often done with high performance PC graphics cards. 
+  * No power is supplied via the PCIe motherboard bus connector. 
+  * If a PCIe Molex connector is not available, an adapter (Logisys AD201 or equivalent) can be used to convert the more common 12V 6-pin connections to the required PCIe Molex
+  * Analog Devices voltage regulators provide a number of on-board power and reference voltages that are derived from the main 12V supply
+  * The on-board battery that supports encryption key storage and the real-time clock is charged when the PCB is powered on and should not need to be replaced during the lifetime of the board.
+  * VADJ controls the signal levels used between the FMC connector and two FPGA Select I/O banks and can be set to 1.2 V, 1.8 V, 2.5 V, or 3.3 V as needed.
+     * The board is shipped with the VADJ supply turned off.
+     * To turn on VADJ, jumper JP5 is installed and the FPGA is configured to drive the VADJ_EN pin (AD16) high.
+     * The VADJ voltage is selected via the FPGA configuration using pins AF19 and AF20 as shown in Table 2.
+  * When jumper JP4 is in place, the USB HID connector provides 5V at up to 0.5 A to external USB devices, including keyboards, mice, and thumb drives. An Analog Devices ADM1177 hot swap controller and power monitor is used to limit output current and allow safe device attachment and removal while the board is powered up. The PIC can also measure USB current and voltage by accessing the on-chip power monitor via the PIC I2C peripheral bus.
