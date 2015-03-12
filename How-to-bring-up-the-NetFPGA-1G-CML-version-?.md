@@ -2,7 +2,7 @@
 
 ## Registration
 * GitHub 저장소에 액세스 하기 위하여 등록 페이지를 방문하여 등록해야 함
-* 이때, GitHub 계정이 있어야 함
+* 이때, GitHub 계정이 있어야 하며, 1~2일 후에 이메일로 등록을 통보 함
    * [Registration page](http://netfpga.org/2014/#/CML_reg_form/)
 
 ## System Requirements
