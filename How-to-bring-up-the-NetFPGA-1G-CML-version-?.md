@@ -21,6 +21,9 @@
    * NetFPGA-10G-live 저장소의 [CML fork(CML 버전)](https://github.com/NetFPGA/NetFPGA-1G-CML-live) 복제
       * 아래의 명령어를 이용하여 작업 디렉토리로 저장소 복제
          * $ git clone https://github.com/NetFPGA/NetFPGA-1G-CML-live.git
+
+[[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/shmin.jpg | height = 200px ]]
+
       * 위의 작업동안 GitHub의 로그인 부분이 나타남 (계정과 패스워드 입력 후 진행)
       * 브랜치와 풀 업데이트 간의 검색이 용이하기 때문에 한 브랜치의 ZIP 파일을 다운로드 하는 것 보다는 저장소 복제를 권장
 
