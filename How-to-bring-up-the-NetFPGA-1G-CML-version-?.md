@@ -143,10 +143,10 @@
        [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/test_env1.jpg | height = 170px | width = 600px ]]
 
 * extra: 시뮬레이션
-   * $ ./nf_test.py hw --major loopback --minor maxsize
-       [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/sim.jpg | height = 300px | width = 600px ]]
+   * $ ./nf_test.py sim --major loopback --minor maxsize
+       [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/sim.jpg | height = 350px | width = 600px ]]
 
 
-   * $ ./nf_test.py hw --major loopback --minor maxsize --gui
-       [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/sim_gui.jpg | height = 300px | width = 600px ]]
+   * $ ./nf_test.py sim --major loopback --minor maxsize --gui
+       [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/sim_gui.jpg | height = 350px | width = 600px ]]
 
