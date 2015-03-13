@@ -79,6 +79,11 @@
 
                [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/ParTimingError.jpg | height = 450px | width = 400px ]]
 
+            * 수정 후 make clean -> make 결과 
+
+               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_success.jpg | height = 800px | width = 400px ]]
+
+
    * 2. 위의 과정이 종료되면 또 다른 'make' 명령어를 이용하여 보드로 비트스트림 파일(reference_nic_nf1_cml/bitfiles에 위치)을 다운로드 할 수 있게 됨
       * $ make download
    * 3. 위의 과정은 J12인 USB_PROG 포트를 통하여 보내는 비트스트림 데이터에 의하여 FPGA의 회로를 구성 함
