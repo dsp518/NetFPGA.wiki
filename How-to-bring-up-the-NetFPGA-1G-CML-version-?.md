@@ -73,11 +73,11 @@
  
       * 아래와 같이 타이밍 에러가 발생하게 되면, hw 디렉토리로 이동하여 system.xmp 파일의 내용 중 'EnableParTimingError: 1' 로 설정되어 있는 부분을, 아래와 같이 'EnableParTimingError: 0' 으로 변경
          * reference_nic_nf1_cml 의 타이밍 에러
-               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/ParTimingError.jpg | height = 750px | width = 700px ]]
+               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_error.jpg | height = 400px | width = 700px ]]
 
          * 수정 부분
 
-               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/ParTimingError.jpg | height = 750px | width = 700px ]]
+               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/ParTimingError.jpg | height = 450px | width = 400px ]]
 
    * 2. 위의 과정이 종료되면 또 다른 'make' 명령어를 이용하여 보드로 비트스트림 파일(reference_nic_nf1_cml/bitfiles에 위치)을 다운로드 할 수 있게 됨
       * $ make download
@@ -126,6 +126,9 @@
    * 'major'와 'minor'에 사용 될 테스트 명은 타겟 레퍼런스 디자인에 따름 
    * An example: $NF_DESIGN_DIR/test 디렉토리에 있는 both_loopback_maxsize
       * 1. 테스트 전 예상 테스트 결과를 위한 포트의 연결이 되어있어야 함
-      * 2. 테스트
+      * 2. 테스트: 연결이 정상적으로 되어있으면 다음과 같이 마지막에 3줄의 메시지를 확인 할 수 있음
+         * Running global setup...  PASS
+         * Running test both_loopback_maxsize... PASS
+         * Running global teardown...  PASS
 
 
