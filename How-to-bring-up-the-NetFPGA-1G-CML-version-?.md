@@ -81,7 +81,7 @@
 
             * 수정 후 make clean -> make 결과 
 
-               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_success.jpg | height = 170px | width = 400px ]]
+               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_success.jpg | height = 170px | width = 600px ]]
 
 
    * 2. 위의 과정이 종료되면 또 다른 'make' 명령어를 이용하여 보드로 비트스트림 파일(reference_nic_nf1_cml/bitfiles에 위치)을 다운로드 할 수 있게 됨
@@ -139,7 +139,8 @@
          * Running global teardown...  PASS
 
    * 참고: 프로젝트에 따라 아래를 참고하여 'bashrc_addon_NetFPGA_10G'를 수정하고 적용하여야 함
-       [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/test_env1.jpg | height = 170px | width = 400px ]]
+
+       [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/test_env1.jpg | height = 170px | width = 600px ]]
 
 * extra: 시뮬레이션
    * $ ./nf_test.py hw --major loopback --minor maxsize
