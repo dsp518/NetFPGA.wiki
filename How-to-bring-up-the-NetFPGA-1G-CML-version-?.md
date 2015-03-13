@@ -61,7 +61,7 @@
 
 
 * Step 4: 프로젝트 빌드 및 비트 파일 다운로드
-   * 1. 프로젝트 빌드는 해당 프로젝트의, 예를 들면 reference_nic_nf1_cml, 디렉토리로 이동하여 다음과 같이 빌드 함
+* 1. 프로젝트 빌드는 해당 프로젝트의, 예를 들면 reference_nic_nf1_cml, 디렉토리로 이동하여 다음과 같이 빌드 함
       * $ cd $NF_DESIGN_DIR
       * $ make
       * 이 과정은 자일링스 디자인 툴인 ISE 14.6에서 synthesis, implementation, place and route, and bitfile generation을 수행 함
@@ -71,9 +71,13 @@
 
            [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make.jpg | height = 150px | width = 700px ]]
  
-      * 타이밍 에러가 발생하게 되면, hw 디렉토리로 이동하여 system.xmp 파일의 내용 중 'EnableParTimingError: 1' 로 설정되어 있는 부분을, 아래와 같이 'EnableParTimingError: 0' 으로 변경 (변경했다가 빌드 재시도 후 중간에 취소하고 1로 재설정하였는데 됨... ㅋ) 
+      * 아래와 같이 타이밍 에러가 발생하게 되면, hw 디렉토리로 이동하여 system.xmp 파일의 내용 중 'EnableParTimingError: 1' 로 설정되어 있는 부분을, 아래와 같이 'EnableParTimingError: 0' 으로 변경
+         * reference_nic_nf1_cml 의 타이밍 에러
+               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/ParTimingError.jpg | height = 750px | width = 700px ]]
 
-           [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/ParTimingError.jpg | height = 150px | width = 700px ]]
+         * 수정 부분
+
+               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/ParTimingError.jpg | height = 750px | width = 700px ]]
 
    * 2. 위의 과정이 종료되면 또 다른 'make' 명령어를 이용하여 보드로 비트스트림 파일(reference_nic_nf1_cml/bitfiles에 위치)을 다운로드 할 수 있게 됨
       * $ make download
@@ -89,14 +93,39 @@
    * 1. 우선, 시스템이 부팅하는 동안 PCIe 장치로써 NetFPGA-1G-CML 보드를 인식할 수 있도록 재부팅을 함
       * 시스템의 파워 유지: 시스템의 파워를 끄게되면 NetFPGA-1G-CML은 구성 된 FPGA의 회로가 초기화 되어 비트스트림 파일을 다시 다운로드 해줘야 함
    * 2. 시스템이 NetFPGA-1G-CML을 인식하였는지의 여부를 확인하기 위하여 재부팅 후에 다음의 명령을 수행하고 다음과 같이 출력이 되는지를 확인 함
-
+      * $ lspci | grep Xilinx
+      * 01:00.0 Ethernet controller: Xilinx Corporation Device 4244
    * 3. 비슷한 결과를 보인다면, NetFPGA-1G-CML 드라이버의 설치 준비가 된 것임
    * 4. step 2 ~ step 3.1 을 다시 수행 한 후 드라이버 소프트웨어가 있는 디렉토리로 이동 후 빌드를 수행
+      * $ cd $NF_DESIGN_DIR/sw/host/driver
+      * $ make
    * 5. 빌드가 완료되면 드라이버는 다음과 같은 명령을 이용하여 설치될 수 있음
+      * $ sudo insmod nf10.ko
 
    * 6. 다음과 같이 NetFPGA-1G-CML의 이더넷 인터페이스의 초기화(사용 가능 상태로 만들기)를 수행
+      * $ sudo ifconfig nf0 up
+      * $ sudo ifconfig nf1 up
+      * $ sudo ifconfig nf2 up
+      * $ sudo ifconfig nf3 up
 
    * 7. 다음의 명령을 이용하여 이더넷 인터페이스의 초기화가 수행되었는지를 확인 함
+      * $ ifconfig -a
 
+   * 8. nf0~nf3 4포트 네트워크 인터페이스 카드로 동작하는 것을 확인 할 수 있음
 
 * Step 6: 테스트 인프라를 가지고 있는 하드웨어의 디자인 검증
+   * 저장소의 각 레퍼런스 디자인은 하드웨어 또는 자일링스의 Isim을 사용하는 시뮬레이션을 이용하여 디자인을 검증하는 실험들의 셋을 가지고 있음
+   * 본 단계에서는 하드웨어 테스트에 중점을 둠
+   * $NF_ROOT/tools/bin/nf_test.py 에 위치한 파이썬 스크립트를 이용하여 테스트를 수행
+   * 파이썬 스크립트는 테스트를 위해 하드웨어 테스트 라이브러리 뿐만 아니라 파라메터와 환경 변수를 이용함
+   * 레퍼런스 디자인 디렉토리에서 테스트를 수행하기 위해 하드웨어 테스트인지 소프트웨어 테스트 인지 구분해줘야 함 ( hw  or  sim )
+   *  그리고, 테스트의 'major'와 'minor' 명을 다음의 예와 같이 구분해줘야 함
+      * 하드웨어 테스트의 예
+         * 구문: ./nf_test.py hw --major <major_name> --minor <minor_name>
+         * 실사용 예: "./nf_test.py hw --major   --minor 
+   * 'major'와 'minor'에 사용 될 테스트 명은 타겟 레퍼런스 디자인에 따름 
+   * An example: $NF_DESIGN_DIR/test 디렉토리에 있는 both_loopback_maxsize
+      * 1. 테스트 전 예상 테스트 결과를 위한 포트의 연결이 되어있어야 함
+      * 2. 테스트
+
+
