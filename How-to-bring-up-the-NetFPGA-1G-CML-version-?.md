@@ -131,6 +131,8 @@
    * 'major'와 'minor'에 사용 될 테스트 명은 타겟 레퍼런스 디자인에 따름 
    * An example: $NF_DESIGN_DIR/test 디렉토리에 있는 both_loopback_maxsize
       * 1. 테스트 전 예상 테스트 결과를 위한 포트의 연결이 되어있어야 함
+         * $ cd $NF_ROOT/tools/bin
+         * $ ./nf_test.py hw --major loopback --minor maxsize
       * 2. 테스트: 연결이 정상적으로 되어있으면 다음과 같이 마지막에 3줄의 메시지를 확인 할 수 있음
          * Running global setup...  PASS
          * Running test both_loopback_maxsize... PASS
