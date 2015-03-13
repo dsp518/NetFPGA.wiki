@@ -58,7 +58,7 @@
            [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 700px | width = 700px ]]
 
    * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
-   * 또는, /NetFPGA-1G-CML-live/projects/reference_flash_nf1_cml/hw 디렉토리로 이동하여 system.xmp 파일을 열어보고 아와 비교
+   * 또는, /NetFPGA-1G-CML-live/projects/reference_flash_nf1_cml/hw 디렉토리로 이동하여 system.xmp 파일을 열어보고 아래와 비교
 
            [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/systemxmp.jpg | height = 700px | width = 700px ]]
 
