@@ -53,21 +53,21 @@
       * $ make hwtestlib
    * 2. NF-1 CML 프로젝트에서 사용되는 IP 코어들은 다음과 같이 빌드 함
       * make cml_cores
-   * 다소 시간이 걸리며, '//Xilinx PCIe core installed.' 메시지를 출력 함
+      * 다소 시간이 걸리며, '//Xilinx PCIe core installed.' 메시지를 출력 함
 
-           [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 700px | width = 700px ]]
+              [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 700px | width = 700px ]]
 
-   * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
+      * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
 
 
 * Step 4: 프로젝트 빌드 및 비트 파일 다운로드
-* 1. 프로젝트 빌드는 해당 프로젝트의, 예를 들면 reference_nic_nf1_cml, 디렉토리로 이동하여 다음과 같이 빌드 함
-      * $ cd $NF_DESIGN_DIR
-      * $ make
-      * 이 과정은 자일링스 디자인 툴인 ISE 14.6에서 synthesis, implementation, place and route, and bitfile generation을 수행 함
-      * 다소 시간이 걸리며, 올바르게 수행되면 'make' 의 마지막 2줄인 다음과 같은 메시지를 출력하며 종료 함
-         * mkdir -p bitfiles
-         * cp hw/implementation/download.bit bitfiles/reference_nic_nf1_cml.bit
+      * 1. 프로젝트 빌드는 해당 프로젝트의, 예를 들면 reference_nic_nf1_cml, 디렉토리로 이동하여 다음과 같이 빌드 함
+         * $ cd $NF_DESIGN_DIR
+         * $ make
+         * 이 과정은 자일링스 디자인 툴인 ISE 14.6에서 synthesis, implementation, place and route, and bitfile generation을 수행 함
+         * 다소 시간이 걸리며, 올바르게 수행되면 'make' 의 마지막 2줄인 다음과 같은 메시지를 출력하며 종료 함
+            * mkdir -p bitfiles
+            * cp hw/implementation/download.bit bitfiles/reference_nic_nf1_cml.bit
 
            [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make.jpg | height = 150px | width = 700px ]]
  
