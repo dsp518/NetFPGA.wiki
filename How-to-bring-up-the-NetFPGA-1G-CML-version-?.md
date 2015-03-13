@@ -68,6 +68,9 @@
       * 다소 시간이 걸리며, 올바르게 수행되면 'make' 의 마지막 2줄인 다음과 같은 메시지를 출력하며 종료 함
          * mkdir -p bitfiles
          * cp hw/implementation/download.bit bitfiles/reference_nic_nf1_cml.bit
+
+           [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make.jpg | height = 200px | width = 700px ]]
+
    * 2. 위의 과정이 종료되면 또 다른 'make' 명령어를 이용하여 보드로 비트스트림 파일(reference_nic_nf1_cml/bitfiles에 위치)을 다운로드 할 수 있게 됨
       * $ make download
    * 3. 위의 과정은 J12인 USB_PROG 포트를 통하여 보내는 비트스트림 데이터에 의하여 FPGA의 회로를 구성 함
