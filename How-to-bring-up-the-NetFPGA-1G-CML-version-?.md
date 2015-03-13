@@ -20,7 +20,7 @@
    * vi로 /etc/ssh/ssh_config 파일을 열어 ForwardX11 yes 로 수정 (#은 놔두고 no에서 yes로만)
 
 ## NetFPGA Setup
-* Step 1: NetFPGA-1G-CML GitHub 저장소 복제(clone) - 다소 시간이 걸림
+### * Step 1: NetFPGA-1G-CML GitHub 저장소 복제(clone) - 다소 시간이 걸림
    * NetFPGA-10G-live 저장소의 [CML fork(CML 버전)](https://github.com/NetFPGA/NetFPGA-1G-CML-live) 복제
       * 아래의 명령어를 이용하여 작업 디렉토리로 저장소 복제
          * $ git clone https://github.com/NetFPGA/NetFPGA-1G-CML-live.git
@@ -31,7 +31,7 @@
       * 위의 작업동안 GitHub의 로그인 부분이 나타남 (계정과 패스워드 입력 후 진행)
       * 브랜치와 풀 업데이트 간의 검색이 용이하기 때문에 한 브랜치의 ZIP 파일을 다운로드 하는 것 보다는 저장소 복제를 권장 (무식해서... 무슨 소린지 모르겠음 ... ㅋ) 
 
-* Step 2: NetFPGA-1G-CML을 이용을 위한 환경 설정
+### * Step 2: NetFPGA-1G-CML을 이용을 위한 환경 설정
    * 1. 자일링스 툴 설치 디렉토리에 있는 'settings64.sh' 스크립트를 실행하여 환경 PATH에 자일링스 툴 등록
       * By default, the command is:
           * $ source /opt/Xilinx/14.6/ISE_DS/settings64.sh
@@ -47,7 +47,7 @@
           * $ echo $NF_ROOT
             ->  /root/NetFPGA-10G-live (expected output)
 
-* Step 3: 하드웨어와 시뮬레이션을 위한 라이브러리들과 IP core 빌드
+### * Step 3: 하드웨어와 시뮬레이션을 위한 라이브러리들과 IP core 빌드
    *  1. 하드웨어와 시뮬레이션 테스트를 위한 하드웨어 테스트 라이브러리들은 다음과 같이 빌드 함
       * $ cd $NF_ROOT
       * $ make hwtestlib
@@ -60,7 +60,7 @@
       * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
 
 
-* Step 4: 프로젝트 빌드 및 비트 파일 다운로드
+### * Step 4: 프로젝트 빌드 및 비트 파일 다운로드
       * 1. 프로젝트 빌드는 해당 프로젝트의, 예를 들면 reference_nic_nf1_cml, 디렉토리로 이동하여 다음과 같이 빌드 함
          * $ cd $NF_DESIGN_DIR
          * $ make
@@ -93,7 +93,7 @@
           * Elapsed time =     62 sec.
           * rm -f bitfiles/download.bit
 
-* Step 5: 시스템 장치로써의 NetFPGA-1G-CML 설치
+### * Step 5: 시스템 장치로써의 NetFPGA-1G-CML 설치
    * FPGA의 회로가 구성된 후 시스템에게 NetFPGA-1G-CML 보드로 무엇을 할 지 알려주는 단계 임
    * 1. 우선, 시스템이 부팅하는 동안 PCIe 장치로써 NetFPGA-1G-CML 보드를 인식할 수 있도록 재부팅을 함
       * 시스템의 파워 유지: 시스템의 파워를 끄게되면 NetFPGA-1G-CML은 구성 된 FPGA의 회로가 초기화 되어 비트스트림 파일을 다시 다운로드 해줘야 함
@@ -118,7 +118,7 @@
 
    * 8. nf0~nf3 4포트 네트워크 인터페이스 카드로 동작하는 것을 확인 할 수 있음
 
-* Step 6: 테스트 인프라를 가지고 있는 하드웨어의 디자인 검증
+### * Step 6: 테스트 인프라를 가지고 있는 하드웨어의 디자인 검증
    * 저장소의 각 레퍼런스 디자인은 하드웨어 또는 자일링스의 Isim을 사용하는 시뮬레이션을 이용하여 디자인을 검증하는 실험들의 셋을 가지고 있음
    * 본 단계에서는 하드웨어 테스트에 중점을 둠
    * $NF_ROOT/tools/bin/nf_test.py 에 위치한 파이썬 스크립트를 이용하여 테스트를 수행
@@ -142,7 +142,7 @@
 
        [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/test_env1.jpg | height = 170px | width = 600px ]]
 
-* extra: 시뮬레이션
+### * extra: 시뮬레이션
    * $ ./nf_test.py sim --major loopback --minor maxsize
        [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/sim.jpg | height = 350px | width = 600px ]]
 
