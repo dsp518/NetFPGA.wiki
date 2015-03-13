@@ -73,7 +73,7 @@
  
       * 아래와 같이 타이밍 에러가 발생하게 되면, hw 디렉토리로 이동하여 system.xmp 파일의 내용 중 'EnableParTimingError: 1' 로 설정되어 있는 부분을, 아래와 같이 'EnableParTimingError: 0' 으로 변경
          * reference_nic_nf1_cml 의 타이밍 에러
-               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_error.jpg | height = 400px | width = 700px ]]
+               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_error.jpg | height = 350px | width = 700px ]]
 
          * 수정 부분
 
