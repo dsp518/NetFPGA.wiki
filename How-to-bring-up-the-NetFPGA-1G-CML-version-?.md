@@ -55,7 +55,7 @@
       * make cml_cores
       * 다소 시간이 걸리며, '//Xilinx PCIe core installed.' 메시지를 출력 함
 
-           [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 150px | width = 700px ]]
+           [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 700px | width = 700px ]]
 
       * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
 
