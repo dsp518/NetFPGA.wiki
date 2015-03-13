@@ -55,7 +55,7 @@
       * make cml_cores
       * 다소 시간이 걸리며, '//Xilinx PCIe core installed.' 메시지를 출력 함
 
-              [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 700px | width = 700px ]]
+           [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_cml_cores.jpg | height = 150px | width = 700px ]]
 
       * 만약, 위의 과정에서 문제가 발생하면 NetFPGA-1G-CML FAQ 에서 확인
 
@@ -81,7 +81,7 @@
 
             * 수정 후 make clean -> make 결과 
 
-               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_success.jpg | height = 800px | width = 400px ]]
+               [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_success.jpg | height = 170px | width = 400px ]]
 
 
    * 2. 위의 과정이 종료되면 또 다른 'make' 명령어를 이용하여 보드로 비트스트림 파일(reference_nic_nf1_cml/bitfiles에 위치)을 다운로드 할 수 있게 됨
