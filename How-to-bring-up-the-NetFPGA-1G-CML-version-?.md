@@ -48,10 +48,10 @@
             ->  /root/NetFPGA-10G-live (expected output)
 
 * Step 3: 하드웨어와 시뮬레이션을 위한 라이브러리들과 IP core 빌드
-   * 1. 하드웨어와 시뮬레이션 테스트를 위한 하드웨어 테스트 라이브러리들은 다음과 같이 빌드 함
+   *  1. 하드웨어와 시뮬레이션 테스트를 위한 하드웨어 테스트 라이브러리들은 다음과 같이 빌드 함
       * $ cd $NF_ROOT
       * $ make hwtestlib
-   * 2. NF-1 CML 프로젝트에서 사용되는 IP 코어들은 다음과 같이 빌드 함
+   *  2. NF-1 CML 프로젝트에서 사용되는 IP 코어들은 다음과 같이 빌드 함
       * make cml_cores
       * 다소 시간이 걸리며, '//Xilinx PCIe core installed.' 메시지를 출력 함
 
@@ -71,11 +71,11 @@
 
            [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make.jpg | height = 150px | width = 700px ]]
  
-      * 아래와 같이 타이밍 에러가 발생하게 되면, hw 디렉토리로 이동하여 system.xmp 파일의 내용 중 'EnableParTimingError: 1' 로 설정되어 있는 부분을, 아래와 같이 'EnableParTimingError: 0' 으로 변경
-         * reference_nic_nf1_cml 의 타이밍 에러
+         * 아래와 같이 타이밍 에러가 발생하게 되면, hw 디렉토리로 이동하여 system.xmp 파일의 내용 중 'EnableParTimingError: 1' 로 설정되어 있는 부분을, 아래와 같이 'EnableParTimingError: 0' 으로 변경
+            * reference_nic_nf1_cml 의 타이밍 에러
                [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_error.jpg | height = 350px | width = 700px ]]
 
-         * 수정 부분
+            * 수정 부분
 
                [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/ParTimingError.jpg | height = 450px | width = 400px ]]
 
