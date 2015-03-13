@@ -7,3 +7,6 @@
     * NetFPGA-based OpenFlow Switch Extension for OpenFlow Testbed, ICEIC.
     * Network Virtualization and QoS control Scheme for NetFPGA-based  OpenFlow Networks, ICEIC
 
+### [Platform Setup](http://users.ecs.soton.ac.uk/drn/ofertie/netfpga_notes.txt)
+
+
