@@ -138,4 +138,12 @@
          * Running test both_loopback_maxsize... PASS
          * Running global teardown...  PASS
 
+   * 참고: 프로젝트에 따라 아래를 참고하여 'bashrc_addon_NetFPGA_10G'를 수정하고 적용하여야 함
+       [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/test_env.jpg | height = 170px | width = 400px ]]
+
+
+
+* extra: 시뮬레이션
+   * $ ./nf_test.py hw --major loopback --minor maxsize
+   * $ ./nf_test.py hw --major loopback --minor maxsize --gui
 
