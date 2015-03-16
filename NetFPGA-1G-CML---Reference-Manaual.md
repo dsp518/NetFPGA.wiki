@@ -29,7 +29,7 @@
   * NetFPGA CML 버전은 12V, 5A 또는 그 이상의 전원을 필요로 함 (5A 이상)
   * 전원은 보드 후면부 J17 Molex 커넥터를 이용하여 공급됨 (PC에서 고성능 그래픽카드의 전원 공급을 위한 포트와 연결 가능)
 
-|![](https://github.com/cmlab/NetFPGA-1G-CML/blob/master/images/NetFPGA-1G-CML-power-connector.png)|
+|![][(https://github.com/cmlab/NetFPGA-1G-CML/blob/master/images/NetFPGA-1G-CML-power-connector.png)  | height = 180px | width = 700px|]
 |------------------------|
 |Figure 1. Power Adapter for Digilent SWPS-60W (connector end view).|
  
