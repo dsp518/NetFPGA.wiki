@@ -20,19 +20,21 @@
   * Digilent 와 Xilinx는 비트스트림 파일을 생성하여 플래시 드라이브에 적재할 수 있을 뿐만 아니라 PC에서 FPGA로 비트스트림을 전송할 수 있는 무료 소프트웨어를 배포하고 있음
      * Digilent의 Adept 와 Xilinx의 iMPACT 어플리케이션은 J12 또는 J15에 연결되는 몇몇 Digilent JTAG 프로그래밍 케이블을 또는 표준 J12에 연결되는 USB A to 마이크로 B 케이블을 이용하여 “download.bit”를 이용하여 직접 FPGA의 회로를 구성할 수 있음
   * 보드의 BPI 플래시는 유사 방법으로(via similar means) FPGA의 회로를 구성함 
-     * BPI 프로그래밍 시, iMPACT는 "download.mcs" 형태의 bitstream을 플래시에 2단계에 걸쳐 저장함 
+     * BPI 프로그래밍 시, iMPACT는 "download.mcs" 형태의 bitstream을 플래시에 2단계 과정으로 걸쳐 전송함 
        * 1) iMPACT는 특정 목적의 BPI 플래시 인터페이스를 가진 FPGA에 직접적으로 FPGA의 회로를 구성함
-       * 2) It will then transfer the .mcs bitstream to the flash through that interface. 
-     * This process is fully automated by the iMPACT program, so a designer only needs to be concerned with the creation of the .mcs file using Xilinx’s design software.
+       * 2) BPI 플래시 인터페이스를 통하여 "download.mcs" 형태의 bitstream을을 전송함
+       * 위의 과정은 iMPACT에서 자동으로 됨. 그렇기 때문에, 디자이너는 오직 Xilinx의 설계 소프트웨어를 이용하여 "download.mcs" 파일 생성에만 신경쓰면 됨
 
 **2. Power Supplies**
-  * The NetFPGA-1G-CML requires a 12V, 5A, or greater power source.
-  * Power is supplied via the J17 Molex connector at the rear of the PCB, as is often done with high performance PC graphics cards. 
-  * No power is supplied via the PCIe motherboard bus connector. 
-  * If a PCIe Molex connector is not available, an adapter (Logisys AD201 or equivalent) can be used to convert the more common 12V 6-pin connections to the required PCIe Molex
-  * Analog Devices voltage regulators provide a number of on-board power and reference voltages that are derived from the main 12V supply
-  * The on-board battery that supports encryption key storage and the real-time clock is charged when the PCB is powered on and should not need to be replaced during the lifetime of the board.
-  * VADJ controls the signal levels used between the FMC connector and two FPGA Select I/O banks and can be set to 1.2 V, 1.8 V, 2.5 V, or 3.3 V as needed.
+  * NetFPGA CML 버전은 12V, 5A 또는 그 이상의 전원을 필요로 함 (5A 이상)
+  * 전원은 보드 후면부 J17 Molex 커넥터를 이용하여 공급됨 (PC에서 고성능 그래픽카드의 전원 공급을 위한 포트와 연결 가능) 
+  * 메인보드의 PCIe 인터페이스를 통하여 전원 공급은 안됨 
+  * 만약, PC의 Molex connector(PC에서 고성능 그래픽카드의 전원 공급을 위한 포트)의 사용이 여의치 않으면, 어댑터(Logisys AD201 or equivalent)를 이용하여 12V 6-pin 연결에 사용될 수 있음
+  * 아날로그 디바이스 사의 전원 레귤레이터는 주 전원인 12V 공급을 받아 보드에서 사용할 수 있도록 함
+  * 암호화 키(encryption key) 저장소와 실시간 시계의 지원을 위한 보드의 배터리는 보드에 전원 인가 시 충전됨 (보드의 라이프타임 동안에는 대체 필요 없음)
+  * VADJ는 FMC 커넥터와  신호의 레벨들을 제어함 
+
+VADJ controls the signal levels used between the FMC connector and two FPGA Select I/O banks and can be set to 1.2 V, 1.8 V, 2.5 V, or 3.3 V as needed.
      * The board is shipped with the VADJ supply turned off.
      * To turn on VADJ, jumper JP5 is installed and the FPGA is configured to drive the VADJ_EN pin (AD16) high.
      * The VADJ voltage is selected via the FPGA configuration using pins AF19 and AF20 as shown in Table 2.
