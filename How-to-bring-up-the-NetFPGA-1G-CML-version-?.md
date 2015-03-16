@@ -66,12 +66,15 @@
       [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make.jpg | height = 150px | width = 700px ]]
     * 아래와 같이 타이밍 에러가 발생하게 되면, hw 디렉토리로 이동하여 system.xmp 파일의 내용 중 'EnableParTimingError: 1' 로 설정되어 있는 부분을, 아래와 같이 'EnableParTimingError: 0' 으로 변경
      * reference_nic_nf1_cml 의 타이밍 에러
+
        [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_error.jpg | height = 350px | width = 700px ]]
 
      * 수정 부분
+
        [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/ParTimingError.jpg | height = 450px | width = 400px ]]
 
      * 수정 후 make clean -> make 결과 
+
        [[ https://github.com/dsp518/NetFPGA/blob/gh-pages/images/make_success.jpg | height = 200px | width = 600px ]]
  * 위의 과정이 종료되면 또 다른 'make' 명령어를 이용하여 보드로 비트스트림 파일(reference_nic_nf1_cml/bitfiles에 위치)을 다운로드 할 수 있게 됨
   * $ make download
