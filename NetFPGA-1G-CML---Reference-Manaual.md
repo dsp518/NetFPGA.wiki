@@ -75,7 +75,7 @@ Table 2. VADJ Settings
 ###### [Back to Top](#Top)
 
 
-## Oscillators and Clocks
+**3. Oscillators and Clocks**
 * 보드의 오실레이터들은 다양한 보드의 서브 시스템들을 지원함
 * low-jitter 125 MHz 오실레이터는 이더넷 파이를 지원함
 * 50 MHz 오실레이터는 FPGA 주 회로 구성(configuration) 클럭에 이용됨
@@ -86,7 +86,7 @@ Table 2. VADJ Settings
 ###### [Back to Top](#Top)
 
 
-## FPGA Memory
+**4. FPGA Memory**
 ### [XC7K325T-1FFG676](http://www.xilinx.com/support/documentation/data_sheets/ds180_7Series_Overview.pdf)
 * XC7K325T FPGA는 내부에 36kbits의 Block RAMs(BRAMs)을 445개 가지고 있고, 이는 두 개의 독립적인 18kb의 BRAM으로 구성할 수 있음. 더군다나 인접한 2개의 36kb의 BRAM을 캐스캐이딩하여 하나의 64kb BRAM으로 구성할 수 있음
 * 각 36kb BRAM은 Simple Dual-Port(SDP) 모드로 설정될 수 있고, BRAM 블럭의 데이터 폭을 두 배로하여 72bit로 설정할 수 있음
@@ -95,11 +95,10 @@ Table 2. VADJ Settings
 * BRAM의 포트들은 싱글 또는 듀얼 클럭 설정될 수 있음 
 * Xilinx 툴 체인은 BRAM 구성과 초기화를 위한 풍부한 선택을 포함함
 * 보다 자세한 정보는 *Xilinx 7 Series FPGAs Memory Resources User Guide* (UG473) 참조
-
 ###### [Back to Top](#Top)
 
 
-## DDR3 Memory
+**5. DDR3 Memory**
 * Micron 사의 MT41K512M8 512MB DDR3 SDRAM 을  which employs
 an 800 MHz byte-wide data bus capable of operating at a data rate of 1600 MT/s.
 * Project development with the SDRAM involves using the Xilinx Memory Interface
@@ -112,7 +111,7 @@ FPGA Select I/O resources for the memory hardware interface.
 ###### [Back to Top](#Top)
 
 
-## QDRII+ Memory
+**6. QDRII+ Memory**
 * A 4.5 MB Cypress CY7C2263KV18 QDRII+ Quad Data Rate SRAM is provided for
 applications that require high speed, low-latency memory. 
 * Common applications include FIFO buffers and table lookups. 
@@ -126,7 +125,7 @@ applications that require high speed, low-latency memory.
 ###### [Back to Top](#Top)
 
 
-## BPI Flash Memory
+**7. BPI Flash Memory**
 * A 1-Gbit Micron BPI (Byte Peripheral Interface) flash memory in a 128 MB x16 configuration is provided to support high-speed FPGA configuration after board reset. 
 * High-speed single-step configuration enables enumeration via the PCIe interface within 100 mS, as required by the PCI specification. 
 * In BPI configuration mode, the FPGA acts as the bus master, driving the flash address and control signals to transfer previously stored bitstream data into the configuration SRAM.
@@ -141,7 +140,7 @@ applications that require high speed, low-latency memory.
 ###### [Back to Top](#Top)
 
 
-## SD Card
+**8. SD Card**
 * The NetFPGA-1G-CML SD card connector supports a second non-volatile storage resource which is also removable. 
 * This connector supports a standard size SD memory card and meets all physical layer requirements of both SPI and SD bus protocols. 
 * It supports the UHS-I pin assignment standard (but not UHS-II) and provides high speed signaling at 3.3V to support SC, HC, and XC class SD cards.
@@ -149,7 +148,7 @@ applications that require high speed, low-latency memory.
 ###### [Back to Top](#Top)
 
 
-## PCIe Interface
+**9. PCIe Interface**
 * The NetFPGA-1G-CML is designed with a PCI-Express form factor to support interconnection with common processor motherboards. 
 * Four of the FPGA’s eight high speed serial GTX transceivers are dedicated to implementing up to four-lanes of Gen. 
 * 2.0 (5 GB/s) PCIe communications with a host processing system. 
@@ -159,7 +158,7 @@ applications that require high speed, low-latency memory.
 ###### [Back to Top](#Top)
 
 
-## Ethernet PHYs
+**10. Ethernet PHYs**
 * Four Realtek RTL8211 Ethernet transceivers (PHYs) are provided to interface to network connections via on-board RJ-45 connectors. 
 * Each RJ-45 has two LEDs to indicate link status and activity. Each PHY controls three LEDs: two on an
 associated RJ-45 and a third on-board (LD5 –LD8.) 
@@ -188,7 +187,7 @@ Table 3. RJ-45 Ethernet Connector LED Function.
 ###### [Back to Top](#Top)
 
 
-## PIC Subsystem
+**11. PIC Subsystem**
 * NetFPGA-1G-CML includes a 32-bit PIC microcontroller for managing USB OTG, real-time clock, and secure storage interfacing. 
 * The PIC is pre-programmed with manufacturing test code and an ability to load FPGA bitstreams from a USB
 memory stick. 
@@ -231,7 +230,7 @@ Table 5. PIC Flash Connections.
 ###### [Back to Top](#Top)
 
 
-## On-Board I/O
+**12. On-Board I/O**
 * Built-in on-board I/O includes four LEDs and six buttons. 
 * Four of the buttons are general-purpose and two are set aside for special functions. 
 * The red special function buttons are reserved for use as an on-chip reset (BTN4 - RESET) to reset the design logic and a configuration reset (BTN5 – PROG) which initiates a new FPGA configuration sequence like that which occurs at power-on.
@@ -241,7 +240,7 @@ Table 5. PIC Flash Connections.
 ###### [Back to Top](#Top)
 
 
-## PMOD Expansion Connectors
+**13. PMOD Expansion Connectors**
 * The NetFPGA-1G-CML has two 12-pin connectors to support I/O expansion via Digilent Pmods. 
 * Digilent manufactures Pmod accessories that support a large variety of external interfaces that increase system flexibility. 
 * The Pmod connectors are 2x6 right-angle 100-mil female connectors that work with the standard 2x6 headers available from a variety of distributors. 
@@ -259,7 +258,7 @@ Table 5. PIC Flash Connections.
 ###### [Back to Top](#Top)
 
 
-## FMC Expansion Connector
+**14. FMC Expansion Connector**
 * The NetFPGA-1G-CML includes a VITA-57 compatible FMC (FPGA Mezzanine Card) carrier connector. 
 * A High Pin Count (HPC) connector is used to provide the maximum possible compatibility with a variety of commercially available mezzanine cards. 
 * Select I/O ports on the XC7K325T are connected to all of the standard Low Pin Count (LPC) signals on the connector, but only 22 of the HPC signals are supported due to the limitations of the FF676 package. 
