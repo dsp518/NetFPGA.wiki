@@ -81,139 +81,100 @@ Table 2. VADJ Settings
 * 50 MHz 오실레이터는 FPGA 주 회로 구성(configuration) 클럭에 이용됨
 * Cypress FX2LP and Microchip PIC 마이크로 컨트돌러들의 내부 오실레이터들은 각각 24 MHz와 8 MHz의 클럭을 발생함
 * FPGA 시스템의 주 클럭은 I/O 뱅크 34의 핀 AA2와 AA2에 연결되는 ultra-low-jitter 200 MHz differential oscillator에 의해서 공급받음 
-   * 이를 통하여 FPGA 내부의 PLL(Phase Locked Loops)을 10개 까지 구동할 수 있고 고성능 다중 클럭 도메인 디자인을 위한 FPGA의 MMCMs (Mixed-Mode Clock Managers) 
+   * 이를 통하여 10개의 FPGA 내부 PLL(Phase Locked Loops)과 고성능 다중 클럭 도메인 디자인을 위한 FPGA의 MMCMs (Mixed-Mode Clock Managers)를 구동할 수 있음 
    * FPGA 내부 클럭 자원들에 관한 세부 사항들은 Xilinx 7-series Clock Resources User Guide(UG472) 를 참조
 ###### [Back to Top](#Top)
 
 
 ## FPGA Memory
-The XC7K325T FPGA includes 445 on-chip Block RAMs (BRAMs) of 36Kb, or 4096
-bytes with two-bit error correction, which amounts to a total of 1.78 MB of
-on-chip, error-corrected static RAM that can be used for a variety of purposes
-ranging from program storage for deeply embedded “bare metal” applications to
-data buffering and table lookup. Each 36Kb BRAM can be partitioned into two
-completely independent 18Kb RAMs to help facilitate more efficient hardware
-utilization. Furthermore, each BRAM can be configured for dual-port operation
-and includes register infrastructure to support FIFO functionality. These BRAM
-ports can be organized in either single or dual-clock configurations. The
-Xilinx tool chain includes a rich selection of resources for on-chip BRAM
-configuration and initialization. Further information is provided in the
-*Xilinx 7 Series FPGAs Memory Resources User Guide* (UG473).
+### [XC7K325T-1FFG676](http://www.xilinx.com/support/documentation/data_sheets/ds180_7Series_Overview.pdf)
+* XC7K325T FPGA는 내부에 36kbits의 Block RAMs(BRAMs)을 445개 가지고 있고, 이는 두 개의 독립적인 18kb의 BRAM으로 구성할 수 있음. 더군다나 인접한 2개의 36kb의 BRAM을 캐스캐이딩하여 하나의 64kb BRAM으로 구성할 수 있음
+* 각 36kb BRAM은 Simple Dual-Port(SDP) 모드로 설정될 수 있고, BRAM 블럭의 데이터 폭을 두 배로하여 72bit로 설정할 수 있음
+* error-corrected static RAM은 깊숙하게 내재 된(deeply embedded) 데이터 버퍼링과 테이블 룩업들을 위한 "bare metal" 어플리케이션들을 위한 프로그램 저장소 부터 다양한 목적으로 사용될 수 있음
+* 각각의 BRAM은 듀얼 포트를 위하여 설정될 수 있고, FIFO 기능을 지원하기 위한 레지스터 인프라를 포함함 
+* BRAM의 포트들은 싱글 또는 듀얼 클럭 설정될 수 있음 
+* Xilinx 툴 체인은 BRAM 구성과 초기화를 위한 풍부한 선택을 포함함
+* 보다 자세한 정보는 *Xilinx 7 Series FPGAs Memory Resources User Guide* (UG473) 참조
 ###### [Back to Top](#Top)
 
 
 ## DDR3 Memory
-The NetFPGA-1G-CML includes a Micron MT41K512M8 512 MB DDR3 SDRAM which employs
+* Micron 사의 MT41K512M8 512MB DDR3 SDRAM 을  which employs
 an 800 MHz byte-wide data bus capable of operating at a data rate of 1600 MT/s.
-Project development with the SDRAM involves using the Xilinx Memory Interface
-Generator (MIG) in either the XPS design tool or the Vivado Design Suite. The
-MIG is an interface generation wizard for selecting part types and configuring
-FPGA Select I/O resources for the memory hardware interface. The interface is
-automatically configured by the MIG for use with the AXI4 system bus and
-provides options for 2:1 or 4:1 memory-to-bus clock ratios. The NetFPGA-1G-CML
-uses a VCCAUX-IO of 2.0V to support high performance DDR3 frequency settings.
-Please see the *Xilinx 7 Series FPGAs Memory Interface Solutions User Guide*
-(UG586) and the Micron 4Gb:x4,x8,x16 DDR3L SDRAM data sheet for more details.
+* Project development with the SDRAM involves using the Xilinx Memory Interface
+Generator (MIG) in either the XPS design tool or the Vivado Design Suite.
+* The MIG is an interface generation wizard for selecting part types and configuring
+FPGA Select I/O resources for the memory hardware interface.
+* The interface is automatically configured by the MIG for use with the AXI4 system bus and provides options for 2:1 or 4:1 memory-to-bus clock ratios. 
+* The NetFPGA-1G-CML uses a VCCAUX-IO of 2.0V to support high performance DDR3 frequency settings.
+* Please see the *Xilinx 7 Series FPGAs Memory Interface Solutions User Guide* (UG586) and the Micron 4Gb:x4,x8,x16 DDR3L SDRAM data sheet for more details.
 ###### [Back to Top](#Top)
 
 
 ## QDRII+ Memory
-A 4.5 MB Cypress CY7C2263KV18 QDRII+ Quad Data Rate SRAM is provided for
-applications that require high speed, low-latency memory. Common applications
-include FIFO buffers and table lookups. The notion of “Quad” data rate comes
-from the ability to simultaneously read from a unidirectional read port and
-write to a unidirectional write port on both clock edges. The NetFPGA-1G-CML
-QDRII+ is capable of operating at up to 450MHz to yield data transfer rates of
-up to 900 MT/s per 2-byte port. This yields a peak bandwidth of up to 3.6 GB/s.
-The Xilinx CORE Generator is able to generate and configure a physical layer
-interface into the QDRII+ via the user friendly Memory Interface Generator
-(MIG) wizard. More information regarding the QDRII+ memory part and the Xilinx
-MIG tool can be found in the Cypress CY7C2263KV18/CY7C2265KV18 data sheet, the
-*Cypress Application Note QDR-II, QDR-II+, DDR-II, DDR-II+ Design Guide*
+* A 4.5 MB Cypress CY7C2263KV18 QDRII+ Quad Data Rate SRAM is provided for
+applications that require high speed, low-latency memory. 
+* Common applications include FIFO buffers and table lookups. 
+* The notion of “Quad” data rate comes from the ability to simultaneously read from a unidirectional read port and write to a unidirectional write port on both clock edges. 
+* The NetFPGA-1G-CML QDRII+ is capable of operating at up to 450MHz to yield data transfer rates of up to 900 MT/s per 2-byte port.
+* This yields a peak bandwidth of up to 3.6 GB/s.
+* The Xilinx CORE Generator is able to generate and configure a physical layer interface into the QDRII+ via the user friendly Memory Interface Generator (MIG) wizard. 
+* More information regarding the QDRII+ memory part and the Xilinx MIG tool can be found in the Cypress CY7C2263KV18/CY7C2265KV18 data sheet, the *Cypress Application Note QDR-II, QDR-II+, DDR-II, DDR-II+ Design Guide*
 (AN4065), and the *Xilinx 7 Series FPGAs Memory Interface Solutions User Guide*
 (UG586).
 ###### [Back to Top](#Top)
 
 
 ## BPI Flash Memory
-A 1-Gbit Micron BPI (Byte Peripheral Interface) flash memory in a 128 MB x16
-configuration is provided to support high-speed FPGA configuration after board
-reset. High-speed single-step configuration enables enumeration via the PCIe
-interface within 100 mS, as required by the PCI specification. In BPI
-configuration mode, the FPGA acts as the bus master, driving the flash address
-and control signals to transfer previously stored bitstream data into the
-configuration SRAM.
+* A 1-Gbit Micron BPI (Byte Peripheral Interface) flash memory in a 128 MB x16 configuration is provided to support high-speed FPGA configuration after board reset. 
+* High-speed single-step configuration enables enumeration via the PCIe interface within 100 mS, as required by the PCI specification. 
+* In BPI configuration mode, the FPGA acts as the bus master, driving the flash address and control signals to transfer previously stored bitstream data into the configuration SRAM.
 
-The BPI flash has enough capacity to store multiple device configurations. This
-facilitates multi-stage configuration boot as well as applications that utilize
-dynamic reconfiguration. Configuration bitstreams are not the only data which
-can be stored in the BPI flash. After configuration is complete, the BPI
-programming pins may be used as normal Select I/O within the design. As a
-result, non-volatile data of any type can also be stored to and retrieved from
-the BPI after device configuration is complete. More information regarding BPI
-based device configuration is available in the *Xilinx 7 Series FPGAs
-Configuration User Guide* (UG470) and application note XAPP587 *BPI Fast
-Configuration and iMPACT Flash Programming with 7 Series FPGAs*. Please also
-refer to the Micron P30-65nm Flash Memory data sheet for more specifics
-regarding device operation.
+* The BPI flash has enough capacity to store multiple device configurations. 
+* This facilitates multi-stage configuration boot as well as applications that utilize dynamic reconfiguration. 
+* Configuration bitstreams are not the only data which can be stored in the BPI flash. 
+* After configuration is complete, the BPI programming pins may be used as normal Select I/O within the design. 
+* As a result, non-volatile data of any type can also be stored to and retrieved from the BPI after device configuration is complete.
+* More information regarding BPI based device configuration is available in the *Xilinx 7 Series FPGAs Configuration User Guide* (UG470) and application note XAPP587 *BPI Fast Configuration and iMPACT Flash Programming with 7 Series FPGAs*. 
+* Please also refer to the Micron P30-65nm Flash Memory data sheet for more specifics regarding device operation.
 ###### [Back to Top](#Top)
 
 
 ## SD Card
-The NetFPGA-1G-CML SD card connector supports a second non-volatile storage
-resource which is also removable. This connector supports a standard size SD
-memory card and meets all physical layer requirements of both SPI and SD bus
-protocols. It supports the UHS-I pin assignment standard (but not UHS-II) and
-provides high speed signaling at 3.3V to support SC, HC, and XC class SD cards.
-Please see *SD Specifications Part 1 Physical Layer Simplified Specification*
-by the Technical Committee of the SD Card Association for more details
-regarding the use of SD memory cards with this connector. 
+* The NetFPGA-1G-CML SD card connector supports a second non-volatile storage resource which is also removable. 
+* This connector supports a standard size SD memory card and meets all physical layer requirements of both SPI and SD bus protocols. 
+* It supports the UHS-I pin assignment standard (but not UHS-II) and provides high speed signaling at 3.3V to support SC, HC, and XC class SD cards.
+* Please see *SD Specifications Part 1 Physical Layer Simplified Specification* by the Technical Committee of the SD Card Association for more details regarding the use of SD memory cards with this connector. 
 ###### [Back to Top](#Top)
 
 
 ## PCIe Interface
-The NetFPGA-1G-CML is designed with a PCI-Express form factor to support
-interconnection with common processor motherboards. Four of the FPGA’s eight
-high speed serial GTX transceivers are dedicated to implementing up to
-four-lanes of Gen. 2.0 (5 GB/s) PCIe communications with a host processing
-system. These transceivers work in conjunction with the on-chip 7 Series
-Integrated PCI Express Block and synthesizable on-chip logic to provide a
-scalable, high performance PCI Express I/O core.
+* The NetFPGA-1G-CML is designed with a PCI-Express form factor to support interconnection with common processor motherboards. 
+* Four of the FPGA’s eight high speed serial GTX transceivers are dedicated to implementing up to four-lanes of Gen. 
+* 2.0 (5 GB/s) PCIe communications with a host processing system. 
+* These transceivers work in conjunction with the on-chip 7 Series Integrated PCI Express Block and synthesizable on-chip logic to provide a scalable, high performance PCI Express I/O core.
 
-This core is configured and incorporated into designs using either the Xilinx
-ISE Coregen tool or via instantiation and customization from the Vivado Design
-Suite IP catalog. Please refer to the *Xilinx 7 Series FPGAs Integrated Block
-for PCI Express V2.0* (PG054) product guide and *7 Series FPGAs GTX/GTH
-Transceivers* (UG476) user guide for more information.
+* This core is configured and incorporated into designs using either the Xilinx ISE Coregen tool or via instantiation and customization from the Vivado Design Suite IP catalog. Please refer to the *Xilinx 7 Series FPGAs Integrated Block for PCI Express V2.0* (PG054) product guide and *7 Series FPGAs GTX/GTH Transceivers* (UG476) user guide for more information.
 ###### [Back to Top](#Top)
 
 
 ## Ethernet PHYs
-Four Realtek RTL8211 Ethernet transceivers (PHYs) are provided to interface to
-network connections via on-board RJ-45 connectors. Each RJ-45 has two LEDs to
-indicate link status and activity. Each PHY controls three LEDs: two on an
-associated RJ-45 and a third on-board (LD5 –LD8.) The PHYs are programmed via a
-shared MDIO bus and are accessed via MDIO addresses 1 through 4: corresponding
-to connectors ETH1 through ETH4 on the PCB. At reset, each PHY defaults to
-1Gbps with the LED configuration shown in Table 3.   
+* Four Realtek RTL8211 Ethernet transceivers (PHYs) are provided to interface to network connections via on-board RJ-45 connectors. 
+* Each RJ-45 has two LEDs to indicate link status and activity. Each PHY controls three LEDs: two on an
+associated RJ-45 and a third on-board (LD5 –LD8.) 
+* The PHYs are programmed via a shared MDIO bus and are accessed via MDIO addresses 1 through 4: corresponding
+to connectors ETH1 through ETH4 on the PCB. At reset, each PHY defaults to 1Gbps with the LED configuration shown in Table 3.   
 
-On each RJ45, the bottom LED is the one that is closest to the PCIe connector.
-The default behavior of the on-board LED is to mimic that of the top RJ45 LED.
-The default auto-negotiation behavior allows each PHY to independently adjust
-its data rate to 10/100 Mbps or 1Gbps as needed.
+* On each RJ45, the bottom LED is the one that is closest to the PCIe connector.
+* The default behavior of the on-board LED is to mimic that of the top RJ45 LED.
+* The default auto-negotiation behavior allows each PHY to independently adjust its data rate to 10/100 Mbps or 1Gbps as needed.
 
-Data is transferred to and from the PHYs via a Reduced Gigabit Media
-Independent Interface (RGMII). This is similar to the Gigabit Media Independent
-Interface (GMII), which uses eight bits for both transmit and receive data.
-RGMII achieves the same data rate with half the number of data bits and
-double-data-rate clocking. 1 Gbps data transfers are thereby achieved using a
-125MHz clock with four bits transferred on each clock edge for both send and
-receive. This provides a significant reduction in the number of FPGA I/O pins
-required to support the four Ethernet interfaces.
+* Data is transferred to and from the PHYs via a Reduced Gigabit Media Independent Interface (RGMII). This is similar to the Gigabit Media Independent Interface (GMII), which uses eight bits for both transmit and receive data.
+* RGMII achieves the same data rate with half the number of data bits and double-data-rate clocking. 1 Gbps data transfers are thereby achieved using a 125MHz clock with four bits transferred on each clock edge for both send and receive. 
+* This provides a significant reduction in the number of FPGA I/O pins required to support the four Ethernet interfaces.
 
-Xilinx provides Ethernet MAC IP that will support 10/100/1000 Mb/s via the ISE
-Design Suite Coregen tool and the Vivado design suite. Please refer to Xilinx
-Product Guide PG051 *LogiCORE IP Tri-Mode Ethernet MAC* for more information.
+* Xilinx provides Ethernet MAC IP that will support 10/100/1000 Mb/s via the ISE Design Suite Coregen tool and the Vivado design suite. 
+* Please refer to Xilinx Product Guide PG051 *LogiCORE IP Tri-Mode Ethernet MAC* for more information.
 
 
 LED         | Action     | Meaning
@@ -227,37 +188,24 @@ Table 3. RJ-45 Ethernet Connector LED Function.
 
 
 ## PIC Subsystem
-NetFPGA-1G-CML includes a 32-bit PIC microcontroller for managing USB OTG,
-real-time clock, and secure storage interfacing. The PIC is pre-programmed with
-manufacturing test code and an ability to load FPGA bitstreams from a USB
-memory stick. It is possible to re-program the PIC to support end-user
-applications that make use of various other PIC subsystem features. This may be
-done via J14 using a PICKit 3 In-Circuit Debugger (Digilent p/n PG164130). If
-you choose to reprogram the PIC subsystem, it is recommended that you carefully
-study the board schematic to avoid issues that may arise with conflicting
-signal levels.
+* NetFPGA-1G-CML includes a 32-bit PIC microcontroller for managing USB OTG, real-time clock, and secure storage interfacing. 
+* The PIC is pre-programmed with manufacturing test code and an ability to load FPGA bitstreams from a USB
+memory stick. 
+* It is possible to re-program the PIC to support end-user applications that make use of various other PIC subsystem features.
+* This may be done via J14 using a PICKit 3 In-Circuit Debugger (Digilent p/n PG164130).
+* If you choose to reprogram the PIC subsystem, it is recommended that you carefully study the board schematic to avoid issues that may arise with conflicting signal levels.
 
-To run the pre-programmed manufacturing test, first set up the NetFPGA-1G-CML
-and host PC as described in Appendix A: Manufacturing Test. When the board is
-powered on, the factory-loaded PIC firmware will search for the bitstream
-“mfg_test.bit” on the USB flash drive and use it to configure the FPGA in slave
-serial mode. After the FPGA has been configured, a test menu will be displayed
-on the terminal emulator window connected to the PmodUSBUART, and the user can
-run the tests by following the menu prompts. If the board is set up as
-described in Appendix A, all tests should pass.
+* To run the pre-programmed manufacturing test, first set up the NetFPGA-1G-CML and host PC as described in Appendix A: Manufacturing Test.
+* When the board is powered on, the factory-loaded PIC firmware will search for the bitstream “mfg_test.bit” on the USB flash drive and use it to configure the FPGA in slave serial mode. 
+* After the FPGA has been configured, a test menu will be displayed on the terminal emulator window connected to the PmodUSBUART, and the user can run the tests by following the menu prompts. 
+* If the board is set up as described in Appendix A, all tests should pass.
 
-The address map of the PIC I2C peripherals is shown in Table 4. The PIC is also
-connected to an MX25L12835E SPI Serial Flash using general-purpose I/O ports
-for increased data storage. The flash's pins are connected to the PIC ports as
-shown in Table 5.
+* The address map of the PIC I2C peripherals is shown in Table 4. The PIC is also connected to an MX25L12835E SPI Serial Flash using general-purpose I/O ports for increased data storage. 
+* The flash's pins are connected to the PIC ports as shown in Table 5.
 
-To program the PIC device, connect a PICkit 3 to the NetFPGA-1G-CML by placing
-a 1x6 pin header in the zig-zag connector J14 and connect it to the PICkit 3
-using a 6-pin cable. If Digilent's 6-pin Pmod cable is used, the white
-indicator dot on the NetFPGA-1G-CML side should be above pin 6, and the dot on
-the PICkit 3 side will be face-up and opposite the white arrow on the PICkit 3.
-The PIC can then be programmed from Microchip's MPLAB X or MPLAB IPE by
-selecting the PICkit 3 as the programming tool.
+* To program the PIC device, connect a PICkit 3 to the NetFPGA-1G-CML by placing a 1x6 pin header in the zig-zag connector J14 and connect it to the PICkit 3 using a 6-pin cable. 
+* If Digilent's 6-pin Pmod cable is used, the white indicator dot on the NetFPGA-1G-CML side should be above pin 6, and the dot on the PICkit 3 side will be face-up and opposite the white arrow on the PICkit 3.
+* The PIC can then be programmed from Microchip's MPLAB X or MPLAB IPE by selecting the PICkit 3 as the programming tool.
 
 
 
@@ -283,12 +231,10 @@ Table 5. PIC Flash Connections.
 
 
 ## On-Board I/O
-Built-in on-board I/O includes four LEDs and six buttons. Four of the buttons
-are general-purpose and two are set aside for special functions. The red
-special function buttons are reserved for use as an on-chip reset (BTN4 -
-RESET) to reset the design logic and a configuration reset (BTN5 – PROG) which
-initiates a new FPGA configuration sequence like that which occurs at power-on.
-It is important to note that the buttons and LEDs are not all constrained to
+* Built-in on-board I/O includes four LEDs and six buttons. 
+* Four of the buttons are general-purpose and two are set aside for special functions. 
+* The red special function buttons are reserved for use as an on-chip reset (BTN4 - RESET) to reset the design logic and a configuration reset (BTN5 – PROG) which initiates a new FPGA configuration sequence like that which occurs at power-on.
+* It is important to note that the buttons and LEDs are not all constrained to
 the same IOSTANDARD on their associated ports, since they are connected to
 otherwise un-allocated ports in different FPGA IO banks. Please refer to
 Appendix B for specific details regarding the button and LED IO port
