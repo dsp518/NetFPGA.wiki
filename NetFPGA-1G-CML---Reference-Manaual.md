@@ -34,6 +34,8 @@
   * 암호화 키(encryption key) 저장소와 실시간 시계의 지원을 위한 보드의 배터리는 보드에 전원 인가 시 충전됨 (보드의 라이프타임 동안에는 대체 필요 없음)
   * VADJ는 FMC 커넥터와 두 개의 FPGA 선택 I/O 뱅크들 사이 신호의 레벨들을 제어하고 필요에 따라 1.2 V, 1.8 V, 2.5 V, 또는 3.3 V 로 설정할 수 있음
      * 보드는 VADJ supply 가 꺼진 상태로 출하됨 (JP5: VADJ가 오픈 ???)
-     * VADJ를 켜기위해서는 JP5에 점퍼 스틱을 이용하여 쇼트 시키고 FPGA는  VADJ_En (AD16) high 로 드라이빙 하도록 설정 되어 있어야 함
-     * The VADJ voltage is selected via the FPGA configuration using pins AF19 and AF20 as shown in Table 2.
-  * When jumper JP4 is in place, the USB HID connector provides 5V at up to 0.5 A to external USB devices, including keyboards, mice, and thumb drives. An Analog Devices ADM1177 hot swap controller and power monitor is used to limit output current and allow safe device attachment and removal while the board is powered up. The PIC can also measure USB current and voltage by accessing the on-chip power monitor via the PIC I2C peripheral bus.
+     * VADJ를 켜기위해서는 JP5에 점퍼 스틱을 이용하여 쇼트 시키고 FPGA는  VADJ_En(AD16)핀을 high 로 드라이빙 하도록 설정 되어 있어야 함
+     * VADJ의 전압은 표2에서 처럼 AF19 핀과 AF20 핀을 사용하는 FPGA 회로 구성(FPGA Configuration)을 통하여 선택 됨
+  * JP4가 점퍼 스틱을 이용하여 쇼트가 되었을 때, USB HID 커넥터는 connector는 외부 USB 장치들에게 5V로 0.5A 까지 공급함(including keyboards, mice, and thumb drives)
+  * 아날로그 디바이스 사의 ADM1177 hot swap controller와 power monitor는 보드의 전원이 인가되는 동안 출력 전류 제한에 사용되고 안정적인 장치 추가와 제거를 허용함(allow)
+  * PIC 또한 PIC의 I2C 인터페이스(peripheral bus)를 이용한 온-칩 파워 모니터에 접속을 통하여 USB 전류와 전압을 측정할 수 있음
