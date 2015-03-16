@@ -1,19 +1,23 @@
 [NetFPGA 1G CML - Reference Manual](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Reference-Manual#fpga-configuration)
 
 **1. FPGA Configuration**
-  * The FPGA may be configured from three different sources. 
-     * an on-board BPI flash
-     * an off-board USB flash drive
-     * via a PC. 
-  * The NetFPGA-1G-CML follows a specific configuration sequence when it powers up and comes out of reset.
-     * If a valid “download.bit” file is detected on an attached USB flash drive, that bitstream will be used to program the FPGA. 
-     * The flash drive must be FAT formatted, contain a single “download.bit” file, and be attached to the USB-HOST port (J13) with jumper JP4 in place. 
-     * If no flash drive bitstream is detected, an attempt will be made to configure the device from the on-board BPI flash address 0x0. 
-     * If no flash bitstream is available, the board idles until it is programmed from a PC.
-PC programming can be done either via a USB cable connected to the USB PROG port (J12), or a JTAG programming cable connected to the XILINX PROG CABLE port (J15). 
-     * Any flash drive bitstreams that are not built for the Xilinx XC7K325T FPGA will be ignored. 
-     * This power-on programming sequence can be re-initiated at any time after power is applied by depressing the red PROG button (BTN5).
-  * Both Digilent and Xilinx distribute free software that can be used to transfer bitstreams from a PC as well as create bitstream files to load via a flash drive.
+  * NetFPGA의 FPGA는 다음의 3가지 방법으로 디지털 회로 구성을 할 수 있음 
+     * 보드의 BPI 플래시 이용
+     * 별도의 USB 플래시 드라이브 이용
+     * PC 이용 
+  * power-on programming sequence
+     * NetFPGA CML 버전은 전원 인가 시와 리셋 시에 특정 회로 구성 순서를 따름
+     * 1) USB 플래시 드라이브가 보드에 장착되어있고 장착 된 USB 플래시 드라이브에서 “download.bit” 파일이 탐색되면, 해당 파일을 통하여 FPGA의 회로를 구성 함 
+        * USB 플래시 드라이브는 FAT 형태로 포맷팅 되어 있어야 함
+        * 하나의 “download.bit” 파일만이 저장되어 있어야 함
+        * JP4 핀 헤더는 점퍼 스틱을 이용하여 쇼트되어 있어야 함
+        * USB 플래시 드라이브는 USB-HOST port (J13)에 연결되어 있어야 함
+     * 2) 위의 1)의 과정에서 FPGA 회로가 구성이 되지 않을 시, 보드에 장착 된 BPI 플래시(address 0x0)에서 FPGA 회로 구성을 시도함 
+     * 3) 위의 2)의 과정에서 FPGA 회로가 구성이 되지 않을 시, 보드는 PC를 통하여 FPGA의 회로가 구성 될 때 까지 대기함
+        * USB PROG 포트(J12)를 이용하는 USB 케이블 또는 Xilinx PROG 케이블 포트(J15)를 이용하는 JTAG 프로그래밍 케이블을 통하여 PC에서 FPGA의 회로를 구성할 수 있음 
+     * 타겟 디바이스가 Xilinx XC7K325T FPGA가 아닌 모든 플래시 드라이브의 비트스트림은 FPGA의 회로 구성 시 무시 됨
+     * This power-on programming sequence can be re-initiated at any time after power is applied by depressing power-on programming sequence는 붉은 색 PROG button(BTN5)를 이용하여 보드에 전원 인가 이후 언제나 다시 할 수 있음
+  * Digilent 와 Xilinx는 비트스트림 파일을 생성하여 플래시 드라이브에 적재할 수 있을 뿐만 아니라 PC에서 FPGA로 비트스트림을 전송할 수 있는 무료 소프트웨어를 배포하고 있음
      * Digilent’s Adept and Xilinx’s iMPACT applications can directly program the FPGA using a .bit file via a standard USB A to Micro B cable connected to J12 or through any of several Digilent JTAG programming cables connected to J15.
   * The on-board BPI flash is programmed via similar means. 
      * When programming the BPI, iMPACT transfers a .mcs format bitstream to the flash in a two-step process. 
