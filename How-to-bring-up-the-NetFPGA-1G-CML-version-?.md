@@ -1,9 +1,7 @@
 
 
 ## [NetFPGA 1G CML Getting Started Guide](https://github.com/NetFPGA/NetFPGA-public/wiki/NetFPGA-1G-CML-Getting-Started-Guide)
-
-[[ https://github.com/cmlab/NetFPGA-1G-CML/blob/master/images/NetFPGA-1G-CML.png | height = 180px | width = 700px ]]
-
+[[ https://github.com/cmlab/NetFPGA-1G-CML/blob/master/images/NetFPGA-1G-CML.png | height = 350px | width = 700px ]]
 ## Registration
 * GitHub 저장소에 액세스 하기 위하여 등록 페이지를 방문하여 등록해야 함
 * 이때, GitHub 계정이 있어야 하며, 1~2일 후에 이메일로 등록을 통보 함
