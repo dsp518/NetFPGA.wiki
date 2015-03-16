@@ -24,6 +24,8 @@
        * 1) iMPACT는 특정 목적의 BPI 플래시 인터페이스를 가진 FPGA에 직접적으로 FPGA의 회로를 구성함
        * 2) BPI 플래시 인터페이스를 통하여 "download.mcs" 형태의 bitstream을을 전송함
        * 위의 과정은 iMPACT에서 자동으로 됨. 그렇기 때문에, 디자이너는 오직 Xilinx의 설계 소프트웨어를 이용하여 "download.mcs" 파일 생성에만 신경쓰면 됨
+###### [Back to Top](#Top)
+
 
 **2. Power Supplies**
   * NetFPGA CML 버전은 12V, 5A 또는 그 이상의 전원을 필요로 함 (5A 이상)
@@ -74,18 +76,13 @@ Table 2. VADJ Settings
 
 
 ## Oscillators and Clocks
-On-board oscillators support various board subsystems. A low-jitter 125 MHz
-oscillator is provided for the Ethernet PHYs and a 50 MHz oscillator drives the
-FPGA master configuration clock. The Cypress FX2LP and Microchip PIC
-microcontrollers each contain on-chip oscillators running at 24 MHz and 8 MHz,
-respectively. 
-
-The main FPGA system clock is provided by an ultra-low-jitter 200 MHz
-differential oscillator connected to pins AA2 and AA3 in I/O bank 34. This can
-drive up to ten internal PLLs (Phase Locked Loops) and MMCMs (Mixed-Mode Clock
-Managers) on the FPGA for high-performance multi-clock-domain designs. Please
-refer to the *Xilinx 7-series Clock Resources User Guide* (UG472) for more
-details on FPGA internal clocking resources.
+* 보드의 오실레이터들은 다양한 보드의 서브 시스템들을 지원함
+* low-jitter 125 MHz 오실레이터는 이더넷 파이를 지원함
+* 50 MHz 오실레이터는 FPGA 주 회로 구성(configuration) 클럭에 이용됨
+* Cypress FX2LP and Microchip PIC 마이크로 컨트돌러들의 내부 오실레이터들은 각각 24 MHz와 8 MHz의 클럭을 발생함
+* FPGA 시스템의 주 클럭은 I/O 뱅크 34의 핀 AA2와 AA2에 연결되는 ultra-low-jitter 200 MHz differential oscillator에 의해서 공급받음 
+   * 이를 통하여 FPGA 내부의 PLL(Phase Locked Loops)을 10개 까지 구동할 수 있고 고성능 다중 클럭 도메인 디자인을 위한 FPGA의 MMCMs (Mixed-Mode Clock Managers) 
+   * FPGA 내부 클럭 자원들에 관한 세부 사항들은 Xilinx 7-series Clock Resources User Guide(UG472) 를 참조
 ###### [Back to Top](#Top)
 
 
