@@ -95,6 +95,7 @@ Table 2. VADJ Settings
 * BRAM의 포트들은 싱글 또는 듀얼 클럭 설정될 수 있음 
 * Xilinx 툴 체인은 BRAM 구성과 초기화를 위한 풍부한 선택을 포함함
 * 보다 자세한 정보는 *Xilinx 7 Series FPGAs Memory Resources User Guide* (UG473) 참조
+
 ###### [Back to Top](#Top)
 
 
@@ -234,28 +235,23 @@ Table 5. PIC Flash Connections.
 * Built-in on-board I/O includes four LEDs and six buttons. 
 * Four of the buttons are general-purpose and two are set aside for special functions. 
 * The red special function buttons are reserved for use as an on-chip reset (BTN4 - RESET) to reset the design logic and a configuration reset (BTN5 – PROG) which initiates a new FPGA configuration sequence like that which occurs at power-on.
-* It is important to note that the buttons and LEDs are not all constrained to
-the same IOSTANDARD on their associated ports, since they are connected to
-otherwise un-allocated ports in different FPGA IO banks. Please refer to
-Appendix B for specific details regarding the button and LED IO port
-constraints.
+* It is important to note that the buttons and LEDs are not all constrained to the same IOSTANDARD on their associated ports, since they are connected to otherwise un-allocated ports in different FPGA IO banks. 
+* Please refer to Appendix B for specific details regarding the button and LED IO port constraints.
+
 ###### [Back to Top](#Top)
 
 
 ## PMOD Expansion Connectors
-The NetFPGA-1G-CML has two 12-pin connectors to support I/O expansion via
-Digilent Pmods. Digilent manufactures Pmod accessories that support a large
-variety of external interfaces that increase system flexibility. The Pmod
-connectors are 2x6 right-angle 100-mil female connectors that work with the
-standard 2x6 headers available from a variety of distributors. On the
-NetFPGA-1G-CML, each 12-pin Pmod connector provides two 3.3V VCC supply
-connections (pins 6 and 12), two Ground connections (pins 5 and 11), and eight
-logic signals (Fig. 2). The supply pins can provide up to 1A of current to
-connected Pmod devices. The logic signals are not matched pairs. They are
-routed without impedance control or delay matching. Note also that the
-connectors are not keyed, so care should be taken to verify that any connected
-devices have Pin 1 aligned with Pin 1 on the connector. Pin1, VCC and GND are
-clearly labeled on the PCB to help simplify proper connection.
+* The NetFPGA-1G-CML has two 12-pin connectors to support I/O expansion via Digilent Pmods. 
+* Digilent manufactures Pmod accessories that support a large variety of external interfaces that increase system flexibility. 
+* The Pmod connectors are 2x6 right-angle 100-mil female connectors that work with the standard 2x6 headers available from a variety of distributors. 
+* On the NetFPGA-1G-CML, each 12-pin Pmod connector provides two 3.3V VCC supply connections (pins 6 and 12), two Ground connections (pins 5 and 11), and eight logic signals (Fig. 2). 
+* The supply pins can provide up to 1A of current to connected Pmod devices. 
+* The logic signals are not matched pairs. 
+* They are routed without impedance control or delay matching. 
+* Note also that the connectors are not keyed, so care should be taken to verify that any connected devices have Pin 1 aligned with Pin 1 on the connector. 
+* Pin1, VCC and GND are clearly labeled on the PCB to help simplify proper connection.
+
 
 |![](https://github.com/cmlab/NetFPGA-1G-CML/blob/master/images/NetFPGA-1G-CML-pmod.png)|
 |-------------|
@@ -264,35 +260,23 @@ clearly labeled on the PCB to help simplify proper connection.
 
 
 ## FMC Expansion Connector
-The NetFPGA-1G-CML includes a VITA-57 compatible FMC (FPGA Mezzanine Card)
-carrier connector. A High Pin Count (HPC) connector is used to provide the
-maximum possible compatibility with a variety of commercially available
-mezzanine cards. Select I/O ports on the XC7K325T are connected to all of the
-standard Low Pin Count (LPC) signals on the connector, but only 22 of the HPC
-signals are supported due to the limitations of the FF676 package. Up to four
-differential send/receive pairs for GTX transceivers are also supported.
+* The NetFPGA-1G-CML includes a VITA-57 compatible FMC (FPGA Mezzanine Card) carrier connector. 
+* A High Pin Count (HPC) connector is used to provide the maximum possible compatibility with a variety of commercially available mezzanine cards. 
+* Select I/O ports on the XC7K325T are connected to all of the standard Low Pin Count (LPC) signals on the connector, but only 22 of the HPC signals are supported due to the limitations of the FF676 package. 
+* Up to four differential send/receive pairs for GTX transceivers are also supported.
 
-The FMC interface signals are driven by two Select I/O banks within the FPGA.
-Signal drive voltages within these banks are configured together to match the
-various requirements of different mezzanine cards. These banks are disabled on
-the board when shipped, but jumper JP5 (VADJ ENABLE) can be installed to
-prepare these I/O banks for use with the FMC connector. Three control outputs
-are then included in the FPGA design configuration to set the FMC signaling
-voltage and enable it. Those signals are VADJ_EN, SET_VADJ1, SET VADJ2, and are
-set according to Table 2. Keep in mind that the IOSTANDARD required by the pin
-constraints associated with the FMC interface will depend upon the VADJ
-selected, and that these VADJ programming signals should be set to constants
-within the design.
+* The FMC interface signals are driven by two Select I/O banks within the FPGA.
+* Signal drive voltages within these banks are configured together to match the various requirements of different mezzanine cards. 
+* These banks are disabled on the board when shipped, but jumper JP5 (VADJ ENABLE) can be installed to prepare these I/O banks for use with the FMC connector. 
+* Three control outputs are then included in the FPGA design configuration to set the FMC signaling voltage and enable it. 
+* Those signals are VADJ_EN, SET_VADJ1, SET VADJ2, and are set according to Table 2. 
+* Keep in mind that the IOSTANDARD required by the pin constraints associated with the FMC interface will depend upon the VADJ selected, and that these VADJ programming signals should be set to constants within the design.
 
-Please refer to the American National Standards Institute ANSI/VITA 57.1 FPGA
-Mezzanine Card (FMC) Standard for additional detail regarding standard FMC
-module and carrier requirements. Refer to Appendix B for specific I/O
-constraints relating FPGA pins to their associated FMC control and connector
-pins.
+* Please refer to the American National Standards Institute ANSI/VITA 57.1 FPGA Mezzanine Card (FMC) Standard for additional detail regarding standard FMC module and carrier requirements. 
+* Refer to Appendix B for specific I/O constraints relating FPGA pins to their associated FMC control and connector pins.
 
-Figure 3 shows the signals that are connected on the FMC connector using the
-FMC standard signal names. No signals in the shaded areas are connected except
-for the GNDs.
+* Figure 3 shows the signals that are connected on the FMC connector using the FMC standard signal names. 
+* No signals in the shaded areas are connected except for the GNDs.
 
 |[![](https://github.com/cmlab/NetFPGA-1G-CML/blob/master/images/NetFPGA-1G-CML-FMC-signal-population.jpg)](https://github.com/cmlab/NetFPGA-1G-CML/blob/master/images/NetFPGA-1G-CML-FMC-signal-population.jpg) |
 |--------------------------------|
