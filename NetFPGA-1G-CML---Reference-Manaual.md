@@ -18,11 +18,11 @@
      * 타겟 디바이스가 Xilinx XC7K325T FPGA가 아닌 모든 플래시 드라이브의 비트스트림은 FPGA의 회로 구성 시 무시 됨
      * This power-on programming sequence can be re-initiated at any time after power is applied by depressing power-on programming sequence는 붉은 색 PROG button(BTN5)를 이용하여 보드에 전원 인가 이후 언제나 다시 할 수 있음
   * Digilent 와 Xilinx는 비트스트림 파일을 생성하여 플래시 드라이브에 적재할 수 있을 뿐만 아니라 PC에서 FPGA로 비트스트림을 전송할 수 있는 무료 소프트웨어를 배포하고 있음
-     * Digilent’s Adept and Xilinx’s iMPACT applications can directly program the FPGA using a .bit file via a standard USB A to Micro B cable connected to J12 or through any of several Digilent JTAG programming cables connected to J15.
-  * The on-board BPI flash is programmed via similar means. 
-     * When programming the BPI, iMPACT transfers a .mcs format bitstream to the flash in a two-step process. 
-       * iMPACT first programs the FPGA directly with a special purpose BPI flash interface. 
-       * It will then transfer the .mcs bitstream to the flash through that interface. 
+     * Digilent의 Adept 와 Xilinx의 iMPACT 어플리케이션은 J12 또는 J15에 연결되는 몇몇 Digilent JTAG 프로그래밍 케이블을 또는 표준 J12에 연결되는 USB A to 마이크로 B 케이블을 이용하여 “download.bit”를 이용하여 직접 FPGA의 회로를 구성할 수 있음
+  * 보드의 BPI 플래시는 유사 방법으로(via similar means) FPGA의 회로를 구성함 
+     * BPI 프로그래밍 시, iMPACT는 "download.mcs" 형태의 bitstream을 플래시에 2단계에 걸쳐 저장함 
+       * 1) iMPACT는 특정 목적의 BPI 플래시 인터페이스를 가진 FPGA에 직접적으로 FPGA의 회로를 구성함
+       * 2) It will then transfer the .mcs bitstream to the flash through that interface. 
      * This process is fully automated by the iMPACT program, so a designer only needs to be concerned with the creation of the .mcs file using Xilinx’s design software.
 
 **2. Power Supplies**
