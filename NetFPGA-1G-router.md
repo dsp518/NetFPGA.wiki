@@ -27,7 +27,9 @@ A text file containing static routes to be added on startup can be specified fro
 * (Optional) Specify a file to log packets in pcap format
 
 
-        Specify a file using the '-l' command line parameter, ie '-l scone.log', all packets received by SCONE will be logged using pcap format to this file. This file can be opened and examined using Wireshark. Note packets that take the hardware forwarding path will not appear in this log file.
+        Specify a file using the '-l' command line parameter, ie '-l scone.log', all packets received by SCONE will be logged using pcap format to this file. This file can be opened and examined using Wireshark.
+
+        Note packets that take the hardware forwarding path will not appear in this log file.
 
 
 
