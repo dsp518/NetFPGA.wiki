@@ -1,10 +1,14 @@
 # 1. Initialinzing startup the SCONE
    The router SCONE(Software Component Of NetFPGA) is a user level router.
 
-1.1 Setup the cpuhw file
-    * A text file named cpuhw must exist in the sw directory that you execute the scone binary.
+**1.1 Setup the cpuhw file**
+* A text file named cpuhw must exist in the sw directory that you execute the scone binary.
+
       The format is as follows:  <interface name>  <ip address>  <ip mask>  <mac address>
+
       An example: eth0 192.168.0.2 255.255.255.0 00:00:00:00:00:01
+
+
         
     * Inside SCONE the interfaces are typically named and referred to as eth0-3, which correspond to the nf2c0-3 ports.
 
