@@ -1,12 +1,12 @@
-### ABSTRACT
+## ABSTRACT
 
-**Cross-Layer Design and Performance Analysis for Maximizing Network Capacity of Wireless Mesh Networks**
+## Cross-Layer Design and Performance Analysis for Maximizing Network Capacity of Wireless Mesh Networks
 
-**Seok-Hong Min**
+## Seok-Hong Min
 
-**Department of Electronics, Radio Sciences & Engineering and Information Communications Engineering, Graduate School, Chungnam National University, Daejeon, Korea**
+## Department of Electronics, Radio Sciences & Engineering and Information Communications Engineering, Graduate School, Chungnam National University, Daejeon, Korea
 
-(Supervised by Professor Byung-Chul Kim)
+### (Supervised by Professor Byung-Chul Kim)
 
 In wireless mesh networks, the path of each flow is determined before the data transmission based on some routing strategies. At this moment, an important factor that should be considered is that the link capacity between mesh routers may be changed based on the current interference of the flow of other mesh router. In general, network availability is also influenced from the interference related to the other layers in the protocol stack.
 
