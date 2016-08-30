@@ -1,4 +1,4 @@
-1. Initialinzing startup the SCONE
+# 1. Initialinzing startup the SCONE
    The router SCONE(Software Component Of NetFPGA) is a user level router.
 
 1.1 Setup the cpuhw file
