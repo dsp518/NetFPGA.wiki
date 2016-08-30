@@ -1,4 +1,4 @@
-# Welcome to the Seokhong Min's wiki!
+# Welcome to Ph.D. Seokhong Min's wiki!
 
 
 
