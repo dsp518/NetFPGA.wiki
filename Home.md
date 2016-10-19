@@ -14,19 +14,19 @@
 
 *Coponents for solving problems with mathematical programming*
 
-decision variable, objective function & constraints 
+* decision variable, objective function & constraints 
 
 *mathematical programming*
 
-Linear Programming (LP, 선형계획법)
+* Linear Programming (LP, 선형계획법)
 
-Non-Linear Programming (NLP, 비선형계획법)
+* Non-Linear Programming (NLP, 비선형계획법)
 
-Integer Programming (IP, 정수계획법)
+* Integer Programming (IP, 정수계획법)
 
-Goal Programming (GP, 목표계획법)
+* Goal Programming (GP, 목표계획법)
 
-Dynamic Programming (DP, 동적계획법)
+* Dynamic Programming (DP, 동적계획법)
 
 
 ***
