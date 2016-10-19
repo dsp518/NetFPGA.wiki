@@ -42,7 +42,7 @@
 
 *How to set-up the NetFPGA platform*
 
-[*Operating System*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage)
+[*Operating System*](https://github.com/dsp518/NetFPGA/wiki/Operating-System)
 
 [*NetFPGA Base Package*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage)
 
