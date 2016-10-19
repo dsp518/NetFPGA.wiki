@@ -1,6 +1,5 @@
 **NetFPGA OpenFlow**
 
-
 1. Install OpenFlow 
 
 1.0. The '-X' turns on X forwarding, so that wireshark can be displayed locally.
@@ -9,7 +8,9 @@ Install RPMForge for required packages:
 
 !!!wget http://apt.sw.be/redhat/el5/en/i386/rpmforge/RPMS/rpmforge-release-0.3.6-1.el5.rf.i386.rpm
 #sudo rpm --import http://apt.sw.be/RPM-GPG-KEY.dag.txt
----> cd ofs_setup_files (or you can download the rpm files via https://www.rpmfind.net/linux/RPM/) 
+
+---> cd ofs_setup_files (or you can download the rpm files via https://www.rpmfind.net/linux/RPM/)
+
 ---> rpm --import RPM-GPG-KEY.dag.txt
 sudo rpm -Uhv rpmforge-release-0.3.6-1.el5.rf.i386.rpm
 
