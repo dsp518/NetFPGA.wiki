@@ -13,7 +13,7 @@
 
 **NetFPGA 1G(original) Guide since Oct. 2016.** (under construction)
 
-*How to set up the NetFPGA platform*
+*How to set-up the NetFPGA platform*
 
 [*Operating System*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage)
 
@@ -21,7 +21,7 @@
 
 [*NetFPGA OpenFlow*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-OpenFlow)
 
-*How to set up the OpenFlow controller (OpenIRIS)*
+*How to set-up the OpenFlow controller (OpenIRIS)*
 
 [*Operating System*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage)
 
@@ -43,7 +43,8 @@
 ***
 
 
-**NetFPGA 1G CML Installation Guide since Feb. 2014.**
+**NetFPGA 1G CML Guide since Feb. 2014.**
 
-*Reference Manaual*
+*Reference Manaual & Set-up*
+
 https://github.com/dsp518/NetFPGA/wiki/3.-NetFPGA-1G-CML---Reference-Manaual
