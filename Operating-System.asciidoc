@@ -156,42 +156,50 @@ gpgcheck = 1
 .#additional packages that extend functionality of existing packages
 
 .[centosplus]
-
 name=CentOS-$releasever - RPMforge.net - dag
-
 baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
-
 .#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
-
 mirrorlist = file:///etc/yum.repos.d/mirrors-rpmforge
-
 enabled = 0
-
 protect = 0
-
 gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
-
 gpgcheck = 1
 
 
 .#contrib - packages by Centos Users
-
 .[contrib]
-
 name=CentOS-$releasever - Contrib
-
 .#mirrorlist=http://mirrorlist.centos.org/?release=$releasever&arch=$basearch&repo=os
-
 .#baseurl=http://mirror.centos.org/centos/$releasever/os/$basearch/
-
 mirrorlist = file:///etc/yum.repos.d/mirrors-rpmforge
-
 enabled = 0
-
 protect = 0
-
 gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
-
 gpgcheck = 1
 
+
+
+***
+
+
+**3. Check your /etc/yum.repo.d/netfpga_CentOS5.repo**
+
+gedit /etc/yum.repos.d/CentOS-Base.repo
+
+
+
+.[netfpga]
+name=NetFPGA repository for CentOS5 - $basearch
+baseurl=http://netfpga.org/yum/el5
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-NETFPGA
+
+
+.[netfpga-source]
+name=NetFPGA repository for CentOS5 - Source
+baseurl=http://netfpga.org/yum/el5
+enabled=0
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-NETFPGA
 
