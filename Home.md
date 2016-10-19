@@ -16,7 +16,7 @@
 
 *Modeling Coponents for Solving Problems with Mathematical Programming*
 
-* decision variable, objective function & constraints 
+* objective function, decision variable & constraints 
 
 *Mathematical Programming*
 
