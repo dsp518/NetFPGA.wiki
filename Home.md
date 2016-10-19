@@ -13,17 +13,22 @@
 
 **NetFPGA 1G(original) Guide since Oct. 2016.** (under construction)
 
-*Installation*
+*How to set up the NetFPGA platform*
+
+[*Operating System*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage)
 
 [*NetFPGA Base Package*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage)
 
 [*NetFPGA OpenFlow*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-OpenFlow)
 
+*How to set up the OpenFlow controller (OpenIRIS)*
+
+
 *Applications*
 
-[*how to use a NetFPGA platform as a linux router*](https://github.com/dsp518/NetFPGA/wiki/Home)
+[*How to use the NetFPGA platform as a linux router*](https://github.com/dsp518/NetFPGA/wiki/Home)
 
-[*how to use a NetFPGA platform as a router using the PW-OSPF*](http://yuba.stanford.edu/cs344/admin/pwospf/)
+[*How to use the NetFPGA platform as a router using the PW-OSPF*](http://yuba.stanford.edu/cs344/admin/pwospf/)
 
 
 ***
