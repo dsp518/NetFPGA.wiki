@@ -23,12 +23,17 @@
 
 *How to set up the OpenFlow controller (OpenIRIS)*
 
+[*Operating System*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage)
+
+[*OpenFlow Controller*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage)
 
 *Applications*
 
 [*How to use the NetFPGA platform as a linux router*](https://github.com/dsp518/NetFPGA/wiki/Home)
 
 [*How to use the NetFPGA platform as a router using the PW-OSPF*](http://yuba.stanford.edu/cs344/admin/pwospf/)
+
+[*How to use the NetFPGA platform as the OpenFlow switch for deploying SDN*](http://yuba.stanford.edu/cs344/admin/pwospf/)
 
 
 ***
