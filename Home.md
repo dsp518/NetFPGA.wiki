@@ -17,9 +17,6 @@ https://github.com/dsp518/NetFPGA/wiki/Home
 https://github.com/dsp518/NetFPGA/wiki/Home
 
 
-**NetFPGA 1G Installation Guide since Oct. 2016.**
-
-
 
 **NetFPGA 1G CML Reference Manaual**
 
