@@ -6,7 +6,7 @@
 
 gedit /etc/yum.conf
 
-[main]
+.[main]
 cachedir=/var/cache/yum
 keepcache=0
 debuglevel=2
@@ -43,14 +43,14 @@ gedit /etc/yum.repos.d/CentOS-Base.repo
 .# remarked out baseurl= line instead.
 .# 
 .# 
-[EPEL5]
+.[EPEL5]
 name=CentOS-$releasever - RPMforge.net - dag
 baseurl = http://dl.fedoraproject.org/pub/epel/5/i386/
 enabled = 1
 gpgcheck = 0
 
 .# 
-[rpmforge]
+.[rpmforge]
 name=CentOS-$releasever - RPMforge.net - dag
 baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
 .#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
@@ -60,7 +60,7 @@ protect = 0
 gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
 gpgcheck = 1
 
-[base]
+.[base]
 name=CentOS-$releasever - RPMforge.net - dag
 baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
 .#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
@@ -71,7 +71,7 @@ gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
 gpgcheck = 1
 
 .#released updates 
-[updates]
+.[updates]
 name=CentOS-$releasever - RPMforge.net - dag
 baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
 .#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
@@ -82,7 +82,7 @@ gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
 gpgcheck = 1
 
 .#additional packages that may be useful
-[extras]
+.[extras]
 name=CentOS-$releasever - RPMforge.net - dag
 baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
 .#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
@@ -93,7 +93,7 @@ gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
 gpgcheck = 1
 
 .#additional packages that extend functionality of existing packages
-[centosplus]
+.[centosplus]
 name=CentOS-$releasever - RPMforge.net - dag
 baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
 .#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
@@ -104,7 +104,7 @@ gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
 gpgcheck = 1
 
 .#contrib - packages by Centos Users
-[contrib]
+.[contrib]
 name=CentOS-$releasever - Contrib
 .#mirrorlist=http://mirrorlist.centos.org/?release=$releasever&arch=$basearch&repo=os
 .#baseurl=http://mirror.centos.org/centos/$releasever/os/$basearch/
