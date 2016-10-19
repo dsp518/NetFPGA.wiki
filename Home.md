@@ -12,11 +12,11 @@
 
 **IBM Optimization Studio for mathematical programming (numerical solution tool)**
 
-*Coponents for solving problems with mathematical programming*
+*Modeling Coponents for solving problems with mathematical programming*
 
 * decision variable, objective function & constraints 
 
-*mathematical programming*
+*Mathematical programming*
 
 * Linear Programming (LP, 선형계획법)
 
