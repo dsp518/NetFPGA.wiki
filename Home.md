@@ -2,7 +2,7 @@
 
 
 
-**Ph.D Dissertation**
+**Ph.D Dissertation (majored in computer networks)**
 
 https://github.com/dsp518/NetFPGA/wiki/0.-Ph.D-Dissertation
 
