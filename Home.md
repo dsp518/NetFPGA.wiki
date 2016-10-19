@@ -8,15 +8,17 @@
 
 [Cross-Layer Design and Performance Analysis for Maximizing Network Capacity of Wireless Mesh Networks](https://github.com/dsp518/NetFPGA/wiki/0.-Ph.D-Dissertation)
 
+
 ***
 
-**IBM Optimization Studio for mathematical programming (numerical solution tool)**
 
-*Modeling Coponents for solving problems with mathematical programming*
+**IBM Optimization Studio for Mathematical Programming (numerical solution tool)**
+
+*Modeling Coponents for Solving Problems with Mathematical Programming*
 
 * decision variable, objective function & constraints 
 
-*Mathematical programming*
+*Mathematical Programming*
 
 * Linear Programming (LP, 선형계획법)
 
