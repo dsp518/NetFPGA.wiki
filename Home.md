@@ -62,7 +62,7 @@
 
 [*How to use the NetFPGA platform as the OpenFlow switch for deploying SDN*](http://yuba.stanford.edu/cs344/admin/pwospf/)
 
-[*How to use the NetFPGA platform as the OpenFlow switch for deploying SDN in multi-controller environment-Network Virtualization*](http://ieeexplore.ieee.org/document/6174738/)
+[*How to use the NetFPGA platform as the OpenFlow switch for deploying SDN in multi-controller environment (Network Virtualization)*](http://ieeexplore.ieee.org/document/6174738/)
 
 
 
