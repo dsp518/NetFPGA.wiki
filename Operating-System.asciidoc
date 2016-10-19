@@ -1,0 +1,115 @@
+**0. Install the CentOS5 (i386, 32bits)**
+
+***
+
+**1. Check your /etc/yum.conf**
+gedit /etc/yum.conf
+
+[main]
+cachedir=/var/cache/yum
+keepcache=0
+debuglevel=2
+logfile=/var/log/yum.log
+distroverpkg=redhat-release
+tolerant=1
+exactarch=1
+obsoletes=1
+gpgcheck=1
+plugins=1
+bugtracker_url=http://bugs.centos.org/set_project.php?project_id=16&ref=http://bugs.centos.org/bug_report_page.php?category=yum
+
+# Note: yum-RHN-plugin doesn't honor this.
+metadata_expire=1h
+
+installonly_limit = 5
+
+# PUT YOUR REPOS HERE OR IN separate files named file.repo
+# in /etc/yum.repos.d
+
+***
+
+**2. Check your /etc/yum.repo.d/CentOS-Base.repo**
+gedit /etc/yum.repos.d/CentOS-Base.repo
+
+# CentOS-Base.repo
+#
+# The mirror system uses the connecting IP address of the client and the
+# update status of each mirror to pick mirrors that are updated to and
+# geographically close to the client.  You should use this for CentOS updates
+# unless you are manually picking other mirrors.
+#
+# If the mirrorlist= does not work for you, as a fall back you can try the 
+# remarked out baseurl= line instead.
+#
+#
+[EPEL5]
+name=CentOS-$releasever - RPMforge.net - dag
+baseurl = http://dl.fedoraproject.org/pub/epel/5/i386/
+enabled = 1
+gpgcheck = 0
+
+#
+[rpmforge]
+name=CentOS-$releasever - RPMforge.net - dag
+baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
+#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
+mirrorlist = file:///etc/yum.repos.d/mirrors-rpmforge
+enabled = 0
+protect = 0
+gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
+gpgcheck = 1
+
+[base]
+name=CentOS-$releasever - RPMforge.net - dag
+baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
+#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
+mirrorlist = file:///etc/yum.repos.d/mirrors-rpmforge
+enabled = 0
+protect = 0
+gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
+gpgcheck = 1
+
+#released updates 
+[updates]
+name=CentOS-$releasever - RPMforge.net - dag
+baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
+#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
+mirrorlist = file:///etc/yum.repos.d/mirrors-rpmforge
+enabled = 0
+protect = 0
+gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
+gpgcheck = 1
+
+#additional packages that may be useful
+[extras]
+name=CentOS-$releasever - RPMforge.net - dag
+baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
+#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
+mirrorlist = file:///etc/yum.repos.d/mirrors-rpmforge
+enabled = 0
+protect = 0
+gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
+gpgcheck = 1
+
+#additional packages that extend functionality of existing packages
+[centosplus]
+name=CentOS-$releasever - RPMforge.net - dag
+baseurl = http://apt.sw.be/redhat/el5/en/$basearch/rpmforge
+#mirrorlist = http://apt.sw.be/redhat/el5/en/mirrors-rpmforge
+mirrorlist = file:///etc/yum.repos.d/mirrors-rpmforge
+enabled = 0
+protect = 0
+gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
+gpgcheck = 1
+
+#contrib - packages by Centos Users
+[contrib]
+name=CentOS-$releasever - Contrib
+#mirrorlist=http://mirrorlist.centos.org/?release=$releasever&arch=$basearch&repo=os
+#baseurl=http://mirror.centos.org/centos/$releasever/os/$basearch/
+mirrorlist = file:///etc/yum.repos.d/mirrors-rpmforge
+enabled = 0
+protect = 0
+gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rpmforge-dag
+gpgcheck = 1
+
