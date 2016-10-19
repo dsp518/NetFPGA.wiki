@@ -6,6 +6,14 @@
 
 https://github.com/dsp518/NetFPGA/wiki/0.-Ph.D-Dissertation
 
+**NetFPGA 1G Installation Guide since Oct. 2016.** (under construction)
+*NetFPGA Base Pakage*
+*NetFPGA OpenFlow*
+
+
+**NetFPGA 1G Installation Guide since Oct. 2016.**
+
+
 
 **NetFPGA 1G CML Reference Manaual**
 
