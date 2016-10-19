@@ -30,6 +30,8 @@
 
 * Dynamic Programming (DP, 동적계획법)
 
+[*How to use the IBM Optimization Studio for Solving Problems*](https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage) (under construction)
+
 
 ***
 
