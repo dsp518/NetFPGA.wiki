@@ -7,8 +7,14 @@
 https://github.com/dsp518/NetFPGA/wiki/0.-Ph.D-Dissertation
 
 **NetFPGA 1G Installation Guide since Oct. 2016.** (under construction)
+
 *NetFPGA Base Pakage*
+
+https://github.com/dsp518/NetFPGA/wiki/Home
+
 *NetFPGA OpenFlow*
+
+https://github.com/dsp518/NetFPGA/wiki/Home
 
 
 **NetFPGA 1G Installation Guide since Oct. 2016.**
