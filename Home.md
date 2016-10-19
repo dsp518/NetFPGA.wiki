@@ -33,6 +33,6 @@ http://yuba.stanford.edu/cs344/admin/pwospf/
 ***
 
 
-**NetFPGA 1G CML Installation Guide since Jan. 2015.**
+**NetFPGA 1G CML Installation Guide since Feb. 2014.**
 *Reference Manaual*
 https://github.com/dsp518/NetFPGA/wiki/3.-NetFPGA-1G-CML---Reference-Manaual
