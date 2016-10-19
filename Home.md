@@ -10,11 +10,11 @@ https://github.com/dsp518/NetFPGA/wiki/0.-Ph.D-Dissertation
 
 *NetFPGA Base Pakage*
 
-https://github.com/dsp518/NetFPGA/wiki/Home
+https://github.com/dsp518/NetFPGA/wiki/NetFPGA-Base-Pakage
 
 *NetFPGA OpenFlow*
 
-https://github.com/dsp518/NetFPGA/wiki/Home
+https://github.com/dsp518/NetFPGA/wiki/NetFPGA-OpenFlow
 
 *how to use a NetFPGA platform as a linux router*
 
