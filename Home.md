@@ -16,6 +16,13 @@ https://github.com/dsp518/NetFPGA/wiki/Home
 
 https://github.com/dsp518/NetFPGA/wiki/Home
 
+*how to use a NetFPGA platform as a linux router*
+
+https://github.com/dsp518/NetFPGA/wiki/Home
+
+*how to use a NetFPGA platform as a router using a PW-OSPF*
+
+http://yuba.stanford.edu/cs344/admin/pwospf/
 
 
 **NetFPGA 1G CML Reference Manaual**
