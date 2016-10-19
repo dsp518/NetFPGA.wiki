@@ -5,9 +5,7 @@
 
 
 **Ph.D Dissertation (majored in computer networks)**
-[NetFPGA Base Package](https://github.com/dsp518/NetFPGA/wiki/0.-Ph.D-Dissertation)
-
-https://github.com/dsp518/NetFPGA/wiki/0.-Ph.D-Dissertation
+[Cross-Layer Design and Performance Analysis for Maximizing Network Capacity of Wireless Mesh Networks](https://github.com/dsp518/NetFPGA/wiki/0.-Ph.D-Dissertation)
 
 ***
 
