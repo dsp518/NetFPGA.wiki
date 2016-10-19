@@ -20,7 +20,7 @@ https://github.com/dsp518/NetFPGA/wiki/Home
 
 https://github.com/dsp518/NetFPGA/wiki/Home
 
-*how to use a NetFPGA platform as a router using a PW-OSPF*
+*how to use a NetFPGA platform as a router using the PW-OSPF*
 
 http://yuba.stanford.edu/cs344/admin/pwospf/
 
