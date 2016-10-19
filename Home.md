@@ -72,6 +72,10 @@
 
 **NetFPGA 1G CML Guide since Feb. 2014.**
 
-*Reference Manaual & Set-up*
+[*Reference Manaual & Set-up*](https://github.com/dsp518/NetFPGA/wiki/3.-NetFPGA-1G-CML---Reference-Manaual)
 
-https://github.com/dsp518/NetFPGA/wiki/3.-NetFPGA-1G-CML---Reference-Manaual
+
+***
+
+
+
