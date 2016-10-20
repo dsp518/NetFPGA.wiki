@@ -9,17 +9,16 @@ Install RPMForge for required packages:
 !!!wget http://apt.sw.be/redhat/el5/en/i386/rpmforge/RPMS/rpmforge-release-0.3.6-1.el5.rf.i386.rpm
 #sudo rpm --import http://apt.sw.be/RPM-GPG-KEY.dag.txt
 
----> cd ofs_setup_files (or you can download the rpm files via https://www.rpmfind.net/linux/RPM/)
-
----> rpm --import RPM-GPG-KEY.dag.txt
-sudo rpm -Uhv rpmforge-release-0.3.6-1.el5.rf.i386.rpm
+   cd ofs_setup_files (or you can download the rpm files via https://www.rpmfind.net/linux/RPM/)
+   rpm --import RPM-GPG-KEY.dag.txt
+   rpm -Uhv rpmforge-release-0.3.6-1.el5.rf.i386.rpm
 
 
 
 
 1.1. Install from the Stanford Git repository: 
 
-yum -y install git automake pkgconfig libtool gcc
+   yum -y install git automake pkgconfig libtool gcc
 
 
 
@@ -29,13 +28,13 @@ yum -y install git automake pkgconfig libtool gcc
 
 1.2. [Git install only] Autoconf 2.60 or later is required. This must currently be installed from source to build from the git repo: 
 
-wget http://ftp.gnu.org/gnu/autoconf/autoconf-2.63.tar.gz
-tar xvzf autoconf-2.63.tar.gz
-cd autoconf-2.63
-./configure --prefix=/usr
-make
-sudo make install
-cd
+   wget http://ftp.gnu.org/gnu/autoconf/autoconf-2.63.tar.gz
+   tar xvzf autoconf-2.63.tar.gz
+   cd autoconf-2.63
+   ./configure --prefix=/usr
+   make
+   make install
+   cd
 
 
 
@@ -44,29 +43,31 @@ cd
 
 1.3. [Git install only] Download git repo with OpenFlow code and history. The latest NetFPGA implementation temporarily resides in a separate branch so you will need to switch to the branch as follows. 
 
-git clone git://openflowswitch.org/openflow.git
-cd openflow
-git checkout -b 1.0.0-netfpga origin/devel/tyabe/1.0.0-netfpga
-./boot.sh
+   git clone git://openflowswitch.org/openflow.git
+   cd openflow
+   git checkout -b 1.0.0-netfpga origin/devel/tyabe/1.0.0-netfpga
+   ./boot.sh
 
 
 
 
 
 1.4. Download NetFPGA bitfile and extract it in the following directory. 
-cd /root/openflow/hw-lib/nf2
-wget http://openflow.org/downloads/netfpga/openflow_switch.bit.100_3.tar.gz
-tar xfvz openflow_switch.bit.100_3.tar.gz
+
+   cd /root/openflow/hw-lib/nf2
+   wget http://openflow.org/downloads/netfpga/openflow_switch.bit.100_3.tar.gz
+   tar xfvz openflow_switch.bit.100_3.tar.gz
 
 
 
 
 
 1.5. Build OpenFlow user-space switches with NetFPGA support:
-cd /root/openflow
-./configure --enable-hw-lib=nf2
-make
-make install
+
+   cd /root/openflow
+   ./configure --enable-hw-lib=nf2
+   make
+   make install
 
 
 
@@ -79,16 +80,16 @@ make install
 
 Install Wireshark and glib: 
 
-sudo yum -y groupinstall "X Window System"
-sudo yum -y install wireshark wireshark-gnome glib2-devel
+   yum -y groupinstall "X Window System"
+   yum -y install wireshark wireshark-gnome glib2-devel
 
 
 Make and install: 
 
-cd utilities/wireshark_dissectors/openflow
-make
-make install
-cd
+   cd utilities/wireshark_dissectors/openflow
+   make
+   make install
+   cd
 
 
 
@@ -101,23 +102,24 @@ cd
 
 !!!sudo yum -y install perl-Convert-Binary-C perl-Data-HexDump perl-Net-Pcap perl-Net-RawIP.i386 perl-Error.noarch
 
---> #cd ofs_setup_files
---> rpm -Uhv perl-Convert-Binary-C-0.71-1.el5.rf.i386.rpm
---> rpm -Uhv perl-Data-HexDump-0.02-1.2.el5.rf.noarch.rpm 
---> rpm -Uhv perl-Net-Pcap-0.16-1.el5.rf.i386.rpm
---> rpm -Uhv perl-Net-RawIP-0.21-1.el5.rf.i386.rpm
---> rpm -Uhv rpm -Uhv perl-Error-0.17019-1.el5.rf.noarch.rpm
+   #cd ofs_setup_files
+
+   #rpm -Uhv perl-Convert-Binary-C-0.71-1.el5.rf.i386.rpm
+   #rpm -Uhv perl-Data-HexDump-0.02-1.2.el5.rf.noarch.rpm 
+   #rpm -Uhv perl-Net-Pcap-0.16-1.el5.rf.i386.rpm
+   #rpm -Uhv perl-Net-RawIP-0.21-1.el5.rf.i386.rpm
+   #rpm -Uhv rpm -Uhv perl-Error-0.17019-1.el5.rf.noarch.rpm
 
 
 !!!wget http://www.cpan.org/authors/id/J/JV/JV/Getopt-Long-2.38.tar.gz
 
----> #cd ofs_setup_files
+   #cd ofs_setup_files
 
-tar xvf Getopt-Long-2.38.tar.gz
-cd Getopt-Long-2.38
-perl Makefile.PL
-make all test
-sudo make install
+   #tar xvf Getopt-Long-2.38.tar.gz
+   #cd Getopt-Long-2.38
+   #perl Makefile.PL
+   #make all test
+   #make install
 
 
 
@@ -126,10 +128,12 @@ sudo make install
 
 3.2 Update the OF_ROOT environment variable and PERL5LIB environment variable: 
 
-cd ~/
-cp openflow/regress/scripts/env_vars .
+   #cd ~/
+   #cp openflow/regress/scripts/env_vars .
+
 !!!vim env_vars
-gedit env_vars
+
+   #gedit env_vars
 
 
 
@@ -148,7 +152,8 @@ export OF_ROOT=/home/yourname/openflow
 3.4 Change yourname to the name of your home directory. If you are following this instruction, it should be openflow:
 
 !!!export OF_ROOT=/home/openflow/openflow
-export OF_ROOT=/root/openflow
+
+   #export OF_ROOT=/root/openflow
 
 
 
@@ -170,8 +175,8 @@ export PERL5LIB=${OFT_ROOT}/lib/Perl5
 
 Stop avahi, to prevent it from polluting the tests with link discovery packets:
 
-sudo /sbin/chkconfig avahi-daemon off
-sudo /etc/rc.d/init.d/avahi-daemon stop
+   #/sbin/chkconfig avahi-daemon off
+   #/etc/rc.d/init.d/avahi-daemon stop
 
 
 
@@ -180,7 +185,7 @@ sudo /etc/rc.d/init.d/avahi-daemon stop
 
 3.7 Disable IPv6, to prevent it from polluting the tests with link discovery packets: First, perform the following command
 
-sudo /sbin/chkconfig ip6tables off
+   #/sbin/chkconfig ip6tables off
 
 
 
@@ -188,9 +193,9 @@ sudo /sbin/chkconfig ip6tables off
 
 3.8 Then create and edit disable-ipv6.conf file.
 
-sudo su
-echo 'options ipv6 disable=1' > /etc/modprobe.d/disable-ipv6.conf
-exit
+   #su
+   #echo 'options ipv6 disable=1' > /etc/modprobe.d/disable-ipv6.conf
+   #exit
 
 
 
@@ -200,7 +205,8 @@ exit
 3.9 Edit network file.
 
 !!!sudo vim /etc/sysconfig/network
-gedit /etc/sysconfig/network
+
+   #gedit /etc/sysconfig/network
 
 
 
@@ -208,7 +214,7 @@ gedit /etc/sysconfig/network
 
 3.10 On the file, the line mentioning "NETWORKING_IPV6=", and if NETWORKING_IPV6=yes, change it to "no".
 
-NETWORKING_IPV6=no
+   NETWORKING_IPV6=no
 
 
 
