@@ -133,7 +133,7 @@ To copy the NetFPGA directory and set the environment variables run the followin
 
 *Verify that four nf2cX interfaces have successfully loaded by executing:*
 
-   ifconfig -a || grep nf2 
+   ifconfig -a | grep nf2 
 
 *Sample correct output:*
 
