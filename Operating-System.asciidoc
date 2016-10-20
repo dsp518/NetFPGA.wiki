@@ -1,3 +1,8 @@
+**NetFPGA wiki**
+
+*https://github.com/NetFPGA/netfpga/wiki/Guide*
+
+
 **0. Install the CentOS5 (i386, 32bits)**
 
 ***
