@@ -111,6 +111,70 @@ To copy the NetFPGA directory and set the environment variables run the followin
 **Reboot your machine !!!**
 
 
+**VerifyHardwareAndSoftware**
+
+**Compile and Load Driver**
+
+*compile*
+
+   cd ~/netfpga/ make
+
+**Load driver and tools**
+
+*Install the driver and reboot. The driver will be stored in /lib/modules/`uname -r`/kernel/drivers/nf2.ko*
+
+   make install
+
+**Reboot your machine !!!**
+
+*Verify that the driver loaded:*
+
+   lsmod  || grep nf2
+
+*Sample correct output:*
+
+   nf2         28428  0 
+
+
+**Verify NetFPGA interfaces**
+
+*Verify that four nf2cX interfaces have successfully loaded by executing:*
+
+   ifconfig -a || grep nf2 
+
+*Sample correct output:*
+
+   nf2c0     Link encap:Ethernet  HWaddr 00:4E:46:32:43:00 
+   
+   nf2c1     Link encap:Ethernet  HWaddr 00:4E:46:32:43:01 
+   
+   nf2c2     Link encap:Ethernet  HWaddr 00:4E:46:32:43:02 
+   
+   nf2c3     Link encap:Ethernet  HWaddr 00:4E:46:32:43:03
+
+
+**Reprogram the CPCI**
+
+* Run the cpci reprogramming script
+
+   /usr/local/sbin/cpci_reprogram.pl --all               
+   (to reprogram all NetFPGAs in a system) 
+
+* Expected output:
+
+   Loading the CPCI Reprogrammer on NetFPGA 0   
+   Loading the CPCI on NetFPGA 0   
+   CPCI on NetFPGA 0 has been successfully reprogrammed 
+
+    * Every time you restart the computer, you need to reload the CPCI!
+    * To have the CPCI reprogrammed when the computer boots add the following line to /etc/rc.local
+
+  /usr/local/netfpga/lib/scripts/cpci_reprogram/cpci_reprogram.pl --all 
+
+    * If the NetFPGA refuses to send packets, and the regression or selftest is failing, make sure you've reprogrammed the cpci.
+
+***
+
 
 *extra. Check your /etc/yum.repo.d/CentOS-Base.repo*
 
@@ -259,39 +323,3 @@ gpgcheck = 1
 
 
 ***
-
-
-**3. Check your /etc/yum.repo.d/netfpga_CentOS5.repo**
-
-gedit /etc/yum.repos.d/CentOS-Base.repo
-
-
-
-.[netfpga]
-name=NetFPGA repository for CentOS5 - $basearch
-
-baseurl=http://netfpga.org/yum/el5
-
-enabled=1
-
-gpgcheck=1
-
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-NETFPGA
-
-
-
-.[netfpga-source]
-name=NetFPGA repository for CentOS5 - Source
-
-baseurl=http://netfpga.org/yum/el5
-
-enabled=0
-
-gpgcheck=1
-
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-NETFPGA
-
-
-
-
-
