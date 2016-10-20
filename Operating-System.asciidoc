@@ -33,10 +33,6 @@ Preparing...                ########################################### [100%]
 
    #yum check-update (if you will meet error messages, check followings(extra))
 
-
-   #rpm -Uhv http://netfpga.org/yum/el5/RPMS/noarch/netfpga-repo-1-1_CentOS5.noarch.rpm 
-
-
 results:
 
 [root@localhost Downloads]# yum check-update
@@ -49,10 +45,15 @@ Loading mirror speeds from cached hostfile
 
 EPEL5                                                    | 3.6 kB     00:00     
 
-EPEL5/primary_db                                         | 2.4 MB     00:00  
+EPEL5/primary_db                                         | 2.4 MB     00:00
 
+
+
+   #rpm -Uhv http://netfpga.org/yum/el5/RPMS/noarch/netfpga-repo-1-1_CentOS5.noarch.rpm 
+
+
+results:
  
-  
 [root@localhost Downloads]# rpm -Uhv http://netfpga.org/yum/el5/RPMS/noarch/netfpga-repo-1-1_CentOS5.noarch.rpm 
 
 Retrieving http://netfpga.org/yum/el5/RPMS/noarch/netfpga-repo-1-1_CentOS5.noarch.rpm
