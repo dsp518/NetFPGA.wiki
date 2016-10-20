@@ -129,7 +129,7 @@ To copy the NetFPGA directory and set the environment variables run the followin
 
 *Verify that the driver loaded:*
 
-   lsmod  || grep nf2
+   lsmod | grep nf2
 
 *Sample correct output:*
 
