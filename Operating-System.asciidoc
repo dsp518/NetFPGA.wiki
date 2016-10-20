@@ -99,6 +99,17 @@ https://www.rpmfind.net/
 *JAVA GUI install*
 
 
+**Create netfpga directory in your user account**
+
+To copy the NetFPGA directory and set the environment variables run the following command
+
+
+   # /usr/local/netfpga/lib/scripts/user_account_setup/user_account_setup.pl
+ 
+
+**Reboot your machine !!!**
+
+
 
 *extra. Check your /etc/yum.repo.d/CentOS-Base.repo*
 
