@@ -27,7 +27,7 @@ warning: rpmforge-release-0.5.2-2.el5.rf.i386.rpm: Header V3 DSA signature: NOKE
 
 Preparing...                ########################################### [100%]
 
-   1:rpmforge-release       ########################################### [100%]
+1:rpmforge-release       ########################################### [100%]
 
 
 
@@ -36,20 +36,34 @@ Preparing...                ########################################### [100%]
 
    #rpm -Uhv http://netfpga.org/yum/el5/RPMS/noarch/netfpga-repo-1-1_CentOS5.noarch.rpm 
 
+
 results:
 
 [root@localhost Downloads]# yum check-update
+
 Loaded plugins: fastestmirror
+
 Repository rpmforge is listed more than once in the configuration
+
 Loading mirror speeds from cached hostfile
+
 EPEL5                                                    | 3.6 kB     00:00     
-EPEL5/primary_db                                         | 2.4 MB     00:00   
+
+EPEL5/primary_db                                         | 2.4 MB     00:00  
+
+ 
   
 [root@localhost Downloads]# rpm -Uhv http://netfpga.org/yum/el5/RPMS/noarch/netfpga-repo-1-1_CentOS5.noarch.rpm 
+
 Retrieving http://netfpga.org/yum/el5/RPMS/noarch/netfpga-repo-1-1_CentOS5.noarch.rpm
+
 warning: /var/tmp/rpm-xfer.MlD4BF: Header V3 DSA signature: NOKEY, key ID 9197a74b
+
 Preparing...                ########################################### [100%]
-   1:netfpga-repo           ########################################### [100%]
+
+1:netfpga-repo           ########################################### [100%]
+
+
 
 
 
