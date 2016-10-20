@@ -49,6 +49,10 @@ EPEL5/primary_db                                         | 2.4 MB     00:00
 
 
 
+**Install NetFPGA Base Package**
+
+*Install NetFPGA yum repository and GPG Key*
+
    #rpm -Uhv http://netfpga.org/yum/el5/RPMS/noarch/netfpga-repo-1-1_CentOS5.noarch.rpm 
 
 
@@ -65,8 +69,14 @@ Preparing...                ########################################### [100%]
 1:netfpga-repo           ########################################### [100%]
 
 
+*Install the NetFPGA base package*
+   # yum install -y iperf  (for testing)
 
 
+   # yum install -y netfpga-base
+
+
+*JAVA GUI install*
 
 
 
