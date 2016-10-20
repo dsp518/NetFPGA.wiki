@@ -9,26 +9,31 @@
 
 **Install RPMforge Yum repository**
 
-$ wget http://apt.sw.be/redhat/el5/en/i386/rpmforge/RPMS/rpmforge-release-0.5.2-2.el5.rf.i386.rpm
+#wget http://apt.sw.be/redhat/el5/en/i386/rpmforge/RPMS/rpmforge-release-0.5.2-2.el5.rf.i386.rpm
 
-$ sudo rpm --import http://apt.sw.be/RPM-GPG-KEY.dag.txt
+#rpm --import http://apt.sw.be/RPM-GPG-KEY.dag.txt
 
 -> If you can't download, go to http://www.rpm-find.net/linux/RPM/
 
-$ sudo rpm -Uhv rpmforge-release-0.5.2-2.el5.rf.i386.rpm
+#rpm -Uhv rpmforge-release-0.5.2-2.el5.rf.i386.rpm
 
 results:
 
-[root@localhost Downloads]# rpm --import RPM-GPG-KEY.dag.txt
+   [root@localhost Downloads]# rpm --import RPM-GPG-KEY.dag.txt
 
-[root@localhost Downloads]# rpm -Uhv rpmforge-release-0.5.2-2.el5.rf.i386.rpm 
+   [root@localhost Downloads]# rpm -Uhv rpmforge-release-0.5.2-2.el5.rf.i386.rpm 
 
-warning: rpmforge-release-0.5.2-2.el5.rf.i386.rpm: Header V3 DSA signature: NOKEY, key ID 6b8d79e6
+   warning: rpmforge-release-0.5.2-2.el5.rf.i386.rpm: Header V3 DSA signature: NOKEY, key ID 6b8d79e6
 
-Preparing...                ########################################### [100%]
+   Preparing...                ########################################### [100%]
 
-   1:rpmforge-release       ########################################### [100%]
+      1:rpmforge-release       ########################################### [100%]
 
+
+
+#yum check-update
+
+-> if you will meet error messages, check followings.
 
 
 
