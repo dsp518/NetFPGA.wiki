@@ -108,7 +108,7 @@ Make and install:
    #rpm -Uhv perl-Data-HexDump-0.02-1.2.el5.rf.noarch.rpm 
    #rpm -Uhv perl-Net-Pcap-0.16-1.el5.rf.i386.rpm
    #rpm -Uhv perl-Net-RawIP-0.21-1.el5.rf.i386.rpm
-   #rpm -Uhv rpm -Uhv perl-Error-0.17019-1.el5.rf.noarch.rpm
+   #rpm -Uhv perl-Error-0.17019-1.el5.rf.noarch.rpm
 
 
 !!!wget http://www.cpan.org/authors/id/J/JV/JV/Getopt-Long-2.38.tar.gz
