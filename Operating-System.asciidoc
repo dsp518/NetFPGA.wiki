@@ -19,15 +19,15 @@
 
 results:
 
-   [root@localhost Downloads]# rpm --import RPM-GPG-KEY.dag.txt
+[root@localhost Downloads]# rpm --import RPM-GPG-KEY.dag.txt
 
-   [root@localhost Downloads]# rpm -Uhv rpmforge-release-0.5.2-2.el5.rf.i386.rpm 
+[root@localhost Downloads]# rpm -Uhv rpmforge-release-0.5.2-2.el5.rf.i386.rpm 
 
-   warning: rpmforge-release-0.5.2-2.el5.rf.i386.rpm: Header V3 DSA signature: NOKEY, key ID 6b8d79e6
+warning: rpmforge-release-0.5.2-2.el5.rf.i386.rpm: Header V3 DSA signature: NOKEY, key ID 6b8d79e6
 
-   Preparing...                ########################################### [100%]
+Preparing...                ########################################### [100%]
 
-      1:rpmforge-release       ########################################### [100%]
+   1:rpmforge-release       ########################################### [100%]
 
 
 
@@ -37,50 +37,8 @@ results:
 
 
 
-*extra - 1. Check your /etc/yum.conf*
 
-
-gedit /etc/yum.conf
-
-.[main]
-
-cachedir=/var/cache/yum
-
-keepcache=0
-
-debuglevel=2
-
-logfile=/var/log/yum.log
-
-distroverpkg=redhat-release
-
-tolerant=1
-
-exactarch=1
-
-obsoletes=1
-
-gpgcheck=1
-
-plugins=1
-
-bugtracker_url=http://bugs.centos.org/set_project.php?project_id=16&ref=http://bugs.centos.org/bug_report_page.php?category=yum
-
-
-.# Note: yum-RHN-plugin doesn't honor this.
-metadata_expire=1h
-
-
-installonly_limit = 5
-
-
-.# PUT YOUR REPOS HERE OR IN separate files named file.repo
-
-.# in /etc/yum.repos.d
-
-
-
-*2. Check your /etc/yum.repo.d/CentOS-Base.repo*
+*extra. Check your /etc/yum.repo.d/CentOS-Base.repo*
 
 gedit /etc/yum.repos.d/CentOS-Base.repo
 
