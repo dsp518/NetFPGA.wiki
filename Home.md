@@ -41,7 +41,7 @@
 
 This describes how to install the OpenVSwitch(ovs) on CentOS 7 for implementing networks of the OpenFlow testbed.
 
-[*Hot to set-up the OpenVSwitch*](https://github.com/dsp518/NetFPGA/wiki/How-To-Install-OpenvSwitch-On-CentOS-7)
+[*Hot to set-up the OpenVSwitch (CentOS 7)*](https://github.com/dsp518/NetFPGA/wiki/How-To-Install-OpenvSwitch-On-CentOS-7)
 
 ***
 
