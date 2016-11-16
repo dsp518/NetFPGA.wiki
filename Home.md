@@ -37,6 +37,13 @@
 
 
 
+**Software-defined Networks with Software-based platforms (CentOS7, Ubuntu 16.04)**
+This describes how to install the OpenVSwitch(ovs) on CentOS 7 for implementing networks of testbed.
+
+***
+
+
+**Software-defined Networks with a Hardware-based platform (NetFPGA)**
 
 **NetFPGA 1G(original) Guide since Oct. 2016.** (under construction)
 
